@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T17:39:44+00:00",
+ "updated": "2026-11-28T23:45:27+00:00",
  "model": "Matchup model with last-season prior, passing/rushing efficiency and players listed Out",
  "games": [
   {
@@ -19417,29 +19417,29 @@
    "neutral": false,
    "start": "2026-11-28T05:00:00.000Z",
    "first_saved": "2026-11-21T07:23:25+00:00",
-   "ours": 14.52,
-   "line": 14.25,
+   "ours": 14.38,
+   "line": 13.25,
    "open": 13.5,
    "inj_home": 0.34,
    "inj_away": 0.36,
-   "ppa_margin": 11.49,
+   "ppa_margin": 11.29,
    "pick_last_ats": 0.5,
    "opp_last_ats": -6.5,
-   "conf": 0.522,
-   "saved_at": "2026-11-28T17:39:44+00:00",
+   "conf": 0.5188,
+   "saved_at": "2026-11-28T23:45:27+00:00",
    "sens": {
-    "model": 0.4998,
-    "eff": 0.5051,
+    "model": 0.4991,
+    "eff": 0.5036,
     "last_ats": 0.4964,
-    "move": 0.502,
+    "move": 0.4993,
     "rest": 0.5,
-    "fav": 0.4911,
+    "fav": 0.4918,
     "home": 0.5013,
     "last_margin": 0.4992,
     "cover_form": 0.4783,
-    "composite": 0.522
+    "composite": 0.5188
    },
-   "total": 51.75,
+   "total": 52.75,
    "ours_total": 54,
    "tconf": null,
    "tfeat": {
@@ -19451,11 +19451,11 @@
    },
    "tens": {
     "form": 0.5,
-    "gap": 0.5025,
-    "high": 0.5089,
+    "gap": 0.5014,
+    "high": 0.5061,
     "last": 0.4983,
     "pace": 0.5009,
-    "composite": 0.5104
+    "composite": 0.5058
    },
    "top_conf": false,
    "top5": false,
@@ -19572,7 +19572,26 @@
    "ttop_conf": false,
    "ttop5": false,
    "max_conf": false,
-   "tmax_conf": false
+   "tmax_conf": false,
+   "home_pts": 24,
+   "away_pts": 21,
+   "results": {
+    "model_close": "L",
+    "model_open": "L",
+    "fav37": "L",
+    "top_conf": null,
+    "top5": null,
+    "ou_model": "L",
+    "ou_ens": "L",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 2.26,
+    "model_open": 4.51
+   }
   },
   {
    "key": "13|Oregon|Washington",
@@ -19582,18 +19601,18 @@
    "neutral": false,
    "start": "2026-11-28T05:00:00.000Z",
    "first_saved": "2026-11-21T07:23:25+00:00",
-   "ours": 12.38,
+   "ours": 12.48,
    "line": 13.5,
    "open": 14.75,
-   "inj_home": 1.46,
+   "inj_home": 1.44,
    "inj_away": 0.43,
    "ppa_margin": 10.47,
    "pick_last_ats": 12.2,
    "opp_last_ats": 18.5,
-   "conf": 0.5148,
-   "saved_at": "2026-11-28T17:39:44+00:00",
+   "conf": 0.515,
+   "saved_at": "2026-11-28T23:45:27+00:00",
    "sens": {
-    "model": 0.5009,
+    "model": 0.5008,
     "eff": 0.5056,
     "last_ats": 0.4968,
     "move": 0.4967,
@@ -19602,9 +19621,9 @@
     "home": 0.5013,
     "last_margin": 0.4947,
     "cover_form": 0.4927,
-    "composite": 0.4852
+    "composite": 0.485
    },
-   "total": 51.5,
+   "total": 51.25,
    "ours_total": 50,
    "tconf": null,
    "tfeat": {
@@ -19616,11 +19635,11 @@
    },
    "tens": {
     "form": 0.4867,
-    "gap": 0.4983,
-    "high": 0.5096,
+    "gap": 0.4986,
+    "high": 0.5102,
     "last": 0.4963,
     "pace": 0.5006,
-    "composite": 0.4915
+    "composite": 0.4926
    },
    "top_conf": false,
    "top5": false,
@@ -19640,16 +19659,16 @@
    "ours": -12.8,
    "line": -13.5,
    "open": -7.25,
-   "inj_home": 1.25,
-   "inj_away": 1.67,
-   "ppa_margin": -11.89,
+   "inj_home": 1.23,
+   "inj_away": 1.66,
+   "ppa_margin": -11.97,
    "pick_last_ats": 6.5,
    "opp_last_ats": 16.0,
-   "conf": 0.5192,
-   "saved_at": "2026-11-28T17:39:44+00:00",
+   "conf": 0.5193,
+   "saved_at": "2026-11-28T23:45:27+00:00",
    "sens": {
     "model": 0.4995,
-    "eff": 0.497,
+    "eff": 0.4972,
     "last_ats": 0.5049,
     "move": 0.4835,
     "rest": 0.5,
@@ -19657,7 +19676,7 @@
     "home": 0.5013,
     "last_margin": 0.5032,
     "cover_form": 0.5073,
-    "composite": 0.5192
+    "composite": 0.5193
    },
    "total": 42.75,
    "ours_total": 41,
@@ -19792,7 +19811,26 @@
    "ttop_conf": false,
    "ttop5": false,
    "max_conf": false,
-   "tmax_conf": false
+   "tmax_conf": false,
+   "home_pts": 10,
+   "away_pts": 17,
+   "results": {
+    "model_close": "L",
+    "model_open": "L",
+    "fav37": null,
+    "top_conf": null,
+    "top5": null,
+    "ou_model": "L",
+    "ou_ens": "L",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 0.42,
+    "model_open": 2.17
+   }
   },
   {
    "key": "13|Charlotte|Navy",
@@ -19847,7 +19885,26 @@
    "ttop_conf": false,
    "ttop5": false,
    "max_conf": false,
-   "tmax_conf": false
+   "tmax_conf": false,
+   "home_pts": 26,
+   "away_pts": 28,
+   "results": {
+    "model_close": "W",
+    "model_open": "W",
+    "fav37": null,
+    "top_conf": null,
+    "top5": null,
+    "ou_model": "W",
+    "ou_ens": "W",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 1.16,
+    "model_open": 0.66
+   }
   },
   {
    "key": "13|Georgia Southern|Louisiana Tech",
@@ -19902,7 +19959,26 @@
    "ttop_conf": false,
    "ttop5": false,
    "max_conf": false,
-   "tmax_conf": false
+   "tmax_conf": false,
+   "home_pts": 41,
+   "away_pts": 3,
+   "results": {
+    "model_close": "L",
+    "model_open": "L",
+    "fav37": null,
+    "top_conf": null,
+    "top5": null,
+    "ou_model": "L",
+    "ou_ens": "L",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 2.39,
+    "model_open": 2.89
+   }
   },
   {
    "key": "13|Miami|Boston College",
@@ -19957,7 +20033,26 @@
    "ttop_conf": false,
    "ttop5": false,
    "max_conf": false,
-   "tmax_conf": false
+   "tmax_conf": false,
+   "home_pts": 45,
+   "away_pts": 11,
+   "results": {
+    "model_close": "W",
+    "model_open": "W",
+    "fav37": null,
+    "top_conf": null,
+    "top5": null,
+    "ou_model": "W",
+    "ou_ens": "W",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 4.23,
+    "model_open": 2.48
+   }
   },
   {
    "key": "13|North Carolina|NC State",
@@ -20012,7 +20107,26 @@
    "ttop_conf": false,
    "ttop5": false,
    "max_conf": false,
-   "tmax_conf": false
+   "tmax_conf": false,
+   "home_pts": 35,
+   "away_pts": 6,
+   "results": {
+    "model_close": "W",
+    "model_open": "W",
+    "fav37": null,
+    "top_conf": null,
+    "top5": null,
+    "ou_model": "W",
+    "ou_ens": "W",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 3.6,
+    "model_open": 7.1
+   }
   },
   {
    "key": "13|Ohio State|Michigan",
@@ -20067,7 +20181,26 @@
    "ttop_conf": false,
    "ttop5": false,
    "max_conf": false,
-   "tmax_conf": false
+   "tmax_conf": false,
+   "home_pts": 45,
+   "away_pts": 0,
+   "results": {
+    "model_close": "W",
+    "model_open": "W",
+    "fav37": null,
+    "top_conf": null,
+    "top5": null,
+    "ou_model": "W",
+    "ou_ens": "W",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 2.91,
+    "model_open": 1.16
+   }
   },
   {
    "key": "13|Syracuse|Notre Dame",
@@ -20122,7 +20255,26 @@
    "ttop_conf": false,
    "ttop5": false,
    "max_conf": false,
-   "tmax_conf": false
+   "tmax_conf": false,
+   "home_pts": 17,
+   "away_pts": 52,
+   "results": {
+    "model_close": "L",
+    "model_open": "L",
+    "fav37": null,
+    "top_conf": "L",
+    "top5": null,
+    "ou_model": "L",
+    "ou_ens": "L",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 4.37,
+    "model_open": 1.62
+   }
   },
   {
    "key": "13|Wyoming|UConn",
@@ -20177,7 +20329,26 @@
    "ttop_conf": false,
    "ttop5": false,
    "max_conf": false,
-   "tmax_conf": false
+   "tmax_conf": false,
+   "home_pts": 10,
+   "away_pts": 17,
+   "results": {
+    "model_close": "W",
+    "model_open": "W",
+    "fav37": "W",
+    "top_conf": null,
+    "top5": null,
+    "ou_model": "L",
+    "ou_ens": "L",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 3.15,
+    "model_open": 3.9
+   }
   },
   {
    "key": "13|Northwestern|Illinois",
@@ -20232,7 +20403,26 @@
    "ttop_conf": false,
    "ttop5": false,
    "max_conf": false,
-   "tmax_conf": false
+   "tmax_conf": false,
+   "home_pts": 31,
+   "away_pts": 17,
+   "results": {
+    "model_close": "W",
+    "model_open": "W",
+    "fav37": "W",
+    "top_conf": null,
+    "top5": null,
+    "ou_model": "W",
+    "ou_ens": "W",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 3.0,
+    "model_open": 6.75
+   }
   },
   {
    "key": "13|Arkansas|LSU",
@@ -20287,7 +20477,26 @@
    "ttop_conf": false,
    "ttop5": false,
    "max_conf": false,
-   "tmax_conf": false
+   "tmax_conf": false,
+   "home_pts": 10,
+   "away_pts": 25,
+   "results": {
+    "model_close": "L",
+    "model_open": "L",
+    "fav37": null,
+    "top_conf": "L",
+    "top5": null,
+    "ou_model": "W",
+    "ou_ens": "W",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 1.64,
+    "model_open": 0.64
+   }
   },
   {
    "key": "13|East Carolina|Florida Atlantic",
@@ -20342,7 +20551,26 @@
    "ttop_conf": false,
    "ttop5": false,
    "max_conf": false,
-   "tmax_conf": false
+   "tmax_conf": false,
+   "home_pts": 16,
+   "away_pts": 42,
+   "results": {
+    "model_close": "L",
+    "model_open": "L",
+    "fav37": "L",
+    "top_conf": null,
+    "top5": null,
+    "ou_model": "L",
+    "ou_ens": "L",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 2.79,
+    "model_open": 3.04
+   }
   },
   {
    "key": "13|Old Dominion|Southern Miss",
@@ -20397,7 +20625,26 @@
    "ttop_conf": false,
    "ttop5": false,
    "max_conf": false,
-   "tmax_conf": false
+   "tmax_conf": false,
+   "home_pts": 10,
+   "away_pts": 27,
+   "results": {
+    "model_close": "L",
+    "model_open": "L",
+    "fav37": null,
+    "top_conf": null,
+    "top5": null,
+    "ou_model": "L",
+    "ou_ens": "L",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 1.65,
+    "model_open": 1.15
+   }
   },
   {
    "key": "13|UL Monroe|Marshall",
@@ -20452,7 +20699,26 @@
    "ttop_conf": false,
    "ttop5": false,
    "max_conf": false,
-   "tmax_conf": false
+   "tmax_conf": false,
+   "home_pts": 17,
+   "away_pts": 27,
+   "results": {
+    "model_close": "L",
+    "model_open": "L",
+    "fav37": "W",
+    "top_conf": null,
+    "top5": null,
+    "ou_model": "W",
+    "ou_ens": "W",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 4.1,
+    "model_open": 1.6
+   }
   },
   {
    "key": "13|Western Kentucky|Kennesaw State",
@@ -20507,7 +20773,26 @@
    "ttop_conf": false,
    "ttop5": false,
    "max_conf": false,
-   "tmax_conf": false
+   "tmax_conf": false,
+   "home_pts": 31,
+   "away_pts": 35,
+   "results": {
+    "model_close": "L",
+    "model_open": "L",
+    "fav37": "W",
+    "top_conf": null,
+    "top5": null,
+    "ou_model": "W",
+    "ou_ens": "W",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 1.89,
+    "model_open": 0.64
+   }
   },
   {
    "key": "13|Colorado|UCF",
@@ -20562,7 +20847,26 @@
    "ttop_conf": false,
    "ttop5": false,
    "max_conf": false,
-   "tmax_conf": false
+   "tmax_conf": false,
+   "home_pts": 47,
+   "away_pts": 28,
+   "results": {
+    "model_close": "L",
+    "model_open": "L",
+    "fav37": "W",
+    "top_conf": null,
+    "top5": null,
+    "ou_model": "W",
+    "ou_ens": "W",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 4.18,
+    "model_open": 3.18
+   }
   },
   {
    "key": "13|Florida International|Sam Houston",
@@ -20617,7 +20921,26 @@
    "ttop_conf": false,
    "ttop5": false,
    "max_conf": false,
-   "tmax_conf": false
+   "tmax_conf": false,
+   "home_pts": 28,
+   "away_pts": 16,
+   "results": {
+    "model_close": "L",
+    "model_open": "W",
+    "fav37": null,
+    "top_conf": null,
+    "top5": null,
+    "ou_model": "L",
+    "ou_ens": "L",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 0.64,
+    "model_open": 0.36
+   }
   },
   {
    "key": "13|Georgia State|Louisiana",
@@ -20672,7 +20995,26 @@
    "ttop_conf": false,
    "ttop5": false,
    "max_conf": false,
-   "tmax_conf": false
+   "tmax_conf": false,
+   "home_pts": 38,
+   "away_pts": 40,
+   "results": {
+    "model_close": "W",
+    "model_open": "W",
+    "fav37": null,
+    "top_conf": null,
+    "top5": null,
+    "ou_model": "W",
+    "ou_ens": "W",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 4.27,
+    "model_open": 4.02
+   }
   },
   {
    "key": "13|Iowa State|Kansas State",
@@ -20727,7 +21069,26 @@
    "ttop_conf": false,
    "ttop5": false,
    "max_conf": false,
-   "tmax_conf": false
+   "tmax_conf": false,
+   "home_pts": 38,
+   "away_pts": 20,
+   "results": {
+    "model_close": "W",
+    "model_open": "W",
+    "fav37": null,
+    "top_conf": null,
+    "top5": null,
+    "ou_model": "W",
+    "ou_ens": "W",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 6.04,
+    "model_open": 6.79
+   }
   },
   {
    "key": "13|James Madison|Coastal Carolina",
@@ -20782,7 +21143,26 @@
    "ttop_conf": false,
    "ttop5": false,
    "max_conf": false,
-   "tmax_conf": false
+   "tmax_conf": false,
+   "home_pts": 66,
+   "away_pts": 10,
+   "results": {
+    "model_close": "W",
+    "model_open": "W",
+    "fav37": null,
+    "top_conf": "W",
+    "top5": "W",
+    "ou_model": "L",
+    "ou_ens": "L",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 0.82,
+    "model_open": 3.57
+   }
   },
   {
    "key": "13|Middle Tennessee|New Mexico State",
@@ -20837,7 +21217,26 @@
    "ttop_conf": false,
    "ttop5": false,
    "max_conf": false,
-   "tmax_conf": false
+   "tmax_conf": false,
+   "home_pts": 49,
+   "away_pts": 35,
+   "results": {
+    "model_close": "W",
+    "model_open": "W",
+    "fav37": "W",
+    "top_conf": null,
+    "top5": null,
+    "ou_model": "W",
+    "ou_ens": "W",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 0.69,
+    "model_open": 0.44
+   }
   },
   {
    "key": "13|Missouri State|Liberty",
@@ -20892,7 +21291,26 @@
    "ttop_conf": false,
    "ttop5": false,
    "max_conf": false,
-   "tmax_conf": false
+   "tmax_conf": false,
+   "home_pts": 29,
+   "away_pts": 52,
+   "results": {
+    "model_close": "L",
+    "model_open": "L",
+    "fav37": null,
+    "top_conf": null,
+    "top5": null,
+    "ou_model": "L",
+    "ou_ens": "L",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 4.3,
+    "model_open": 1.05
+   }
   },
   {
    "key": "13|Rice|Army",
@@ -20947,7 +21365,26 @@
    "ttop_conf": false,
    "ttop5": false,
    "max_conf": false,
-   "tmax_conf": false
+   "tmax_conf": false,
+   "home_pts": 17,
+   "away_pts": 35,
+   "results": {
+    "model_close": "L",
+    "model_open": "L",
+    "fav37": null,
+    "top_conf": null,
+    "top5": null,
+    "ou_model": "W",
+    "ou_ens": "W",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 0.56,
+    "model_open": 2.81
+   }
   },
   {
    "key": "13|Arkansas State|Troy",
@@ -21002,7 +21439,26 @@
    "ttop_conf": false,
    "ttop5": false,
    "max_conf": false,
-   "tmax_conf": false
+   "tmax_conf": false,
+   "home_pts": 21,
+   "away_pts": 7,
+   "results": {
+    "model_close": "W",
+    "model_open": "W",
+    "fav37": "W",
+    "top_conf": null,
+    "top5": null,
+    "ou_model": "W",
+    "ou_ens": "W",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 0.89,
+    "model_open": 0.89
+   }
   },
   {
    "key": "13|Virginia Tech|Virginia",
@@ -21057,7 +21513,26 @@
    "ttop_conf": false,
    "ttop5": false,
    "max_conf": false,
-   "tmax_conf": false
+   "tmax_conf": false,
+   "home_pts": 13,
+   "away_pts": 37,
+   "results": {
+    "model_close": "W",
+    "model_open": "W",
+    "fav37": "L",
+    "top_conf": null,
+    "top5": null,
+    "ou_model": "L",
+    "ou_ens": "L",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 2.33,
+    "model_open": 2.08
+   }
   },
   {
    "key": "13|BYU|Cincinnati",
@@ -21892,19 +22367,19 @@
    "neutral": false,
    "start": "2026-11-29T00:00:00.000Z",
    "first_saved": "2026-11-22T17:14:08+00:00",
-   "ours": 23.14,
+   "ours": 23.26,
    "line": 23.5,
    "open": 22.5,
    "inj_home": 0.82,
    "inj_away": 0.13,
-   "ppa_margin": 24.47,
+   "ppa_margin": 24.4,
    "pick_last_ats": -27.5,
    "opp_last_ats": -12.2,
-   "conf": 0.542,
-   "saved_at": "2026-11-28T17:39:44+00:00",
+   "conf": 0.5422,
+   "saved_at": "2026-11-28T23:45:27+00:00",
    "sens": {
-    "model": 0.5003,
-    "eff": 0.4982,
+    "model": 0.5002,
+    "eff": 0.4983,
     "last_ats": 0.4922,
     "move": 0.5026,
     "rest": 0.5,
@@ -21912,9 +22387,9 @@
     "home": 0.5013,
     "last_margin": 0.4956,
     "cover_form": 0.5073,
-    "composite": 0.458
+    "composite": 0.4578
    },
-   "total": 52.5,
+   "total": 53.25,
    "ours_total": 51,
    "tconf": null,
    "tfeat": {
@@ -21926,11 +22401,11 @@
    },
    "tens": {
     "form": 0.4934,
-    "gap": 0.4983,
-    "high": 0.5068,
+    "gap": 0.4975,
+    "high": 0.5048,
     "last": 0.4973,
     "pace": 0.5037,
-    "composite": 0.4902
+    "composite": 0.4868
    },
    "top_conf": false,
    "top5": false,
@@ -21947,30 +22422,30 @@
    "neutral": false,
    "start": "2026-11-29T00:30:00.000Z",
    "first_saved": "2026-11-22T17:14:08+00:00",
-   "ours": -8.83,
-   "line": -9.5,
+   "ours": -8.72,
+   "line": -9.25,
    "open": -1.0,
    "inj_home": 0.36,
-   "inj_away": 4.45,
-   "ppa_margin": -14.86,
+   "inj_away": 4.43,
+   "ppa_margin": -14.85,
    "pick_last_ats": -13.5,
    "opp_last_ats": -21.5,
-   "conf": 0.5252,
-   "saved_at": "2026-11-28T17:39:44+00:00",
+   "conf": 0.526,
+   "saved_at": "2026-11-28T23:45:27+00:00",
    "sens": {
-    "model": 0.4995,
-    "eff": 0.51,
+    "model": 0.4996,
+    "eff": 0.5104,
     "last_ats": 0.4959,
-    "move": 0.4775,
+    "move": 0.4782,
     "rest": 0.5,
-    "fav": 0.5059,
+    "fav": 0.5057,
     "home": 0.5013,
     "last_margin": 0.4976,
     "cover_form": 0.5217,
-    "composite": 0.5252
+    "composite": 0.526
    },
    "total": 47.5,
-   "ours_total": 45,
+   "ours_total": 44,
    "tconf": null,
    "tfeat": {
     "last_h": 16.5,
@@ -21981,11 +22456,11 @@
    },
    "tens": {
     "form": 0.5133,
-    "gap": 0.4972,
+    "gap": 0.4961,
     "high": 0.5205,
     "last": 0.4958,
     "pace": 0.4976,
-    "composite": 0.5281
+    "composite": 0.526
    },
    "top_conf": false,
    "top5": false,
@@ -22002,29 +22477,29 @@
    "neutral": false,
    "start": "2026-11-29T02:00:00.000Z",
    "first_saved": "2026-11-22T07:04:25+00:00",
-   "ours": 10.86,
-   "line": 9.25,
+   "ours": 11.03,
+   "line": 9.5,
    "open": 6.0,
    "inj_home": 0.35,
    "inj_away": 0.61,
-   "ppa_margin": 8.27,
+   "ppa_margin": 8.43,
    "pick_last_ats": -3.0,
    "opp_last_ats": 0.2,
-   "conf": 0.5354,
-   "saved_at": "2026-11-28T17:39:44+00:00",
+   "conf": 0.5357,
+   "saved_at": "2026-11-28T23:45:27+00:00",
    "sens": {
-    "model": 0.4987,
-    "eff": 0.5018,
+    "model": 0.4988,
+    "eff": 0.502,
     "last_ats": 0.5017,
-    "move": 0.5086,
+    "move": 0.5093,
     "rest": 0.5018,
-    "fav": 0.4943,
+    "fav": 0.4941,
     "home": 0.5013,
     "last_margin": 0.4985,
     "cover_form": 0.5217,
-    "composite": 0.5354
+    "composite": 0.5357
    },
-   "total": 53.5,
+   "total": 52.25,
    "ours_total": 55,
    "tconf": null,
    "tfeat": {
@@ -22036,11 +22511,11 @@
    },
    "tens": {
     "form": 0.5,
-    "gap": 0.5017,
-    "high": 0.5041,
+    "gap": 0.5031,
+    "high": 0.5075,
     "last": 0.499,
     "pace": 0.4978,
-    "composite": 0.5097
+    "composite": 0.5155
    },
    "top_conf": false,
    "top5": false,
@@ -22058,26 +22533,26 @@
    "start": "2026-11-29T02:00:00.000Z",
    "first_saved": "2026-11-22T17:14:08+00:00",
    "ours": 6.89,
-   "line": 4.5,
+   "line": 4.0,
    "open": 4.5,
    "inj_home": 0.44,
    "inj_away": 0.65,
-   "ppa_margin": 7.61,
+   "ppa_margin": 7.49,
    "pick_last_ats": -4.2,
    "opp_last_ats": 1.0,
-   "conf": 0.5116,
-   "saved_at": "2026-11-28T17:39:44+00:00",
+   "conf": 0.5099,
+   "saved_at": "2026-11-28T23:45:27+00:00",
    "sens": {
-    "model": 0.4981,
-    "eff": 0.4942,
+    "model": 0.4977,
+    "eff": 0.4935,
     "last_ats": 0.5027,
-    "move": 0.5,
+    "move": 0.4987,
     "rest": 0.5018,
-    "fav": 0.4972,
+    "fav": 0.4975,
     "home": 0.5013,
     "last_margin": 0.5009,
     "cover_form": 0.5145,
-    "composite": 0.5116
+    "composite": 0.5099
    },
    "total": 44.5,
    "ours_total": 41,
@@ -22112,18 +22587,18 @@
    "neutral": false,
    "start": "2026-11-29T02:30:00.000Z",
    "first_saved": "2026-11-22T17:14:08+00:00",
-   "ours": 3.65,
+   "ours": 3.99,
    "line": 3.25,
    "open": 5.25,
    "inj_home": 0.16,
    "inj_away": 0.38,
-   "ppa_margin": -0.81,
+   "ppa_margin": -0.76,
    "pick_last_ats": -3.5,
    "opp_last_ats": -5.0,
-   "conf": 0.5258,
-   "saved_at": "2026-11-28T17:39:44+00:00",
+   "conf": 0.525,
+   "saved_at": "2026-11-28T23:45:27+00:00",
    "sens": {
-    "model": 0.4997,
+    "model": 0.4994,
     "eff": 0.5075,
     "last_ats": 0.4992,
     "move": 0.4947,
@@ -22132,9 +22607,9 @@
     "home": 0.5013,
     "last_margin": 0.498,
     "cover_form": 0.529,
-    "composite": 0.5258
+    "composite": 0.525
    },
-   "total": 56.5,
+   "total": 56.75,
    "ours_total": 48,
    "tconf": null,
    "tfeat": {
@@ -22146,11 +22621,11 @@
    },
    "tens": {
     "form": 0.5066,
-    "gap": 0.4905,
-    "high": 0.4959,
+    "gap": 0.4903,
+    "high": 0.4952,
     "last": 0.5078,
     "pace": 0.4951,
-    "composite": 0.4949
+    "composite": 0.4937
    },
    "top_conf": false,
    "top5": false,
@@ -22167,19 +22642,19 @@
    "neutral": false,
    "start": "2026-11-29T02:30:00.000Z",
    "first_saved": "2026-11-22T23:39:33+00:00",
-   "ours": -9.39,
+   "ours": -9.32,
    "line": -7.25,
    "open": -7.25,
-   "inj_home": 1.41,
+   "inj_home": 1.4,
    "inj_away": 0.66,
-   "ppa_margin": -7.74,
+   "ppa_margin": -7.78,
    "pick_last_ats": 14.0,
    "opp_last_ats": -0.5,
-   "conf": 0.51,
-   "saved_at": "2026-11-28T17:39:44+00:00",
+   "conf": 0.5101,
+   "saved_at": "2026-11-28T23:45:27+00:00",
    "sens": {
-    "model": 0.5017,
-    "eff": 0.5009,
+    "model": 0.5016,
+    "eff": 0.501,
     "last_ats": 0.5074,
     "move": 0.5,
     "rest": 0.4982,
@@ -22187,10 +22662,10 @@
     "home": 0.5013,
     "last_margin": 0.5053,
     "cover_form": 0.5,
-    "composite": 0.49
+    "composite": 0.4899
    },
    "total": 53.25,
-   "ours_total": 46,
+   "ours_total": 47,
    "tconf": null,
    "tfeat": {
     "last_h": 3.5,
@@ -22201,11 +22676,11 @@
    },
    "tens": {
     "form": 0.5133,
-    "gap": 0.4919,
+    "gap": 0.493,
     "high": 0.5048,
     "last": 0.5003,
     "pace": 0.4983,
-    "composite": 0.5041
+    "composite": 0.5063
    },
    "top_conf": false,
    "top5": false,
@@ -22222,27 +22697,27 @@
    "neutral": false,
    "start": "2026-11-29T03:00:00.000Z",
    "first_saved": "2026-11-22T23:39:33+00:00",
-   "ours": 1.83,
-   "line": 2.5,
+   "ours": 1.88,
+   "line": 1.5,
    "open": 2.25,
    "inj_home": 0.83,
    "inj_away": 0.78,
-   "ppa_margin": -0.27,
-   "pick_last_ats": 0.5,
-   "opp_last_ats": -13.5,
-   "conf": 0.5095,
-   "saved_at": "2026-11-28T17:39:44+00:00",
+   "ppa_margin": -0.28,
+   "pick_last_ats": -13.5,
+   "opp_last_ats": 0.5,
+   "conf": 0.5429,
+   "saved_at": "2026-11-28T23:45:27+00:00",
    "sens": {
-    "model": 0.5005,
-    "eff": 0.5051,
+    "model": 0.4997,
+    "eff": 0.5033,
     "last_ats": 0.5072,
-    "move": 0.5007,
+    "move": 0.498,
     "rest": 0.5018,
-    "fav": 0.4984,
+    "fav": 0.4991,
     "home": 0.5013,
     "last_margin": 0.5,
     "cover_form": 0.5073,
-    "composite": 0.4905
+    "composite": 0.5429
    },
    "total": 59.25,
    "ours_total": 58,
@@ -22277,19 +22752,19 @@
    "neutral": false,
    "start": "2026-11-29T04:00:00.000Z",
    "first_saved": "2026-11-22T23:39:33+00:00",
-   "ours": 15.98,
+   "ours": 15.88,
    "line": 13.5,
    "open": 13.5,
    "inj_home": 0.08,
    "inj_away": 0.0,
-   "ppa_margin": 9.11,
+   "ppa_margin": 8.9,
    "pick_last_ats": -1.0,
    "opp_last_ats": -3.8,
-   "conf": 0.5215,
-   "saved_at": "2026-11-28T17:39:44+00:00",
+   "conf": 0.5221,
+   "saved_at": "2026-11-28T23:45:27+00:00",
    "sens": {
     "model": 0.4981,
-    "eff": 0.5081,
+    "eff": 0.5085,
     "last_ats": 0.4986,
     "move": 0.5,
     "rest": 0.4825,
@@ -22297,7 +22772,7 @@
     "home": 0.5013,
     "last_margin": 0.498,
     "cover_form": 0.5,
-    "composite": 0.5215
+    "composite": 0.5221
    },
    "total": 39.5,
    "ours_total": 40,
@@ -22325,6 +22800,61 @@
    "tmax_conf": false
   },
   {
+   "key": "14|Liberty|Jacksonville State",
+   "week": 14,
+   "home": "Liberty",
+   "away": "Jacksonville State",
+   "neutral": false,
+   "start": "2026-12-05T00:00:00.000Z",
+   "first_saved": "2026-11-28T23:45:27+00:00",
+   "ours": 13.34,
+   "line": 12.5,
+   "open": 12.5,
+   "inj_home": 0.8,
+   "inj_away": 1.96,
+   "ppa_margin": 14.38,
+   "pick_last_ats": 3.2,
+   "opp_last_ats": -7.2,
+   "conf": 0.5118,
+   "saved_at": "2026-11-28T23:45:27+00:00",
+   "max_conf": false,
+   "sens": {
+    "model": 0.4993,
+    "eff": 0.4965,
+    "last_ats": 0.4946,
+    "move": 0.5,
+    "rest": 0.4877,
+    "fav": 0.4922,
+    "home": 0.5013,
+    "last_margin": 0.4973,
+    "cover_form": 0.4762,
+    "composite": 0.5118
+   },
+   "total": 52.5,
+   "ours_total": 45,
+   "tconf": null,
+   "tfeat": {
+    "last_h": 27.5,
+    "last_a": -7.8,
+    "form_h": 0.429,
+    "form_a": 0.615,
+    "pace": 62.4
+   },
+   "tens": {
+    "form": 0.4962,
+    "gap": 0.4916,
+    "high": 0.5068,
+    "last": 0.4955,
+    "pace": 0.5045,
+    "composite": 0.478
+   },
+   "tmax_conf": false,
+   "top_conf": false,
+   "top5": false,
+   "ttop_conf": false,
+   "ttop5": false
+  },
+  {
    "key": "14|Boise State|San Diego State",
    "week": 14,
    "home": "Boise State",
@@ -22332,20 +22862,20 @@
    "neutral": false,
    "start": "2026-12-05T01:00:00.000Z",
    "first_saved": "2026-11-28T08:02:20+00:00",
-   "ours": 13.94,
+   "ours": 13.87,
    "line": 15.5,
    "open": 15.5,
    "inj_home": 0.21,
    "inj_away": 0.77,
-   "ppa_margin": 11.93,
+   "ppa_margin": 11.84,
    "pick_last_ats": 22.5,
    "opp_last_ats": -22.5,
-   "conf": 0.4959,
-   "saved_at": "2026-11-28T17:39:44+00:00",
+   "conf": 0.4956,
+   "saved_at": "2026-11-28T23:45:27+00:00",
    "max_conf": false,
    "sens": {
-    "model": 0.5012,
-    "eff": 0.5066,
+    "model": 0.5013,
+    "eff": 0.5068,
     "last_ats": 0.5231,
     "move": 0.5,
     "rest": 0.5,
@@ -22353,9 +22883,9 @@
     "home": 0.5013,
     "last_margin": 0.5006,
     "cover_form": 0.5,
-    "composite": 0.5041
+    "composite": 0.5044
    },
-   "total": 58.5,
+   "total": 57.5,
    "ours_total": 60,
    "tconf": null,
    "tfeat": {
@@ -22367,11 +22897,11 @@
    },
    "tens": {
     "form": 0.4801,
-    "gap": 0.5017,
-    "high": 0.4904,
+    "gap": 0.5028,
+    "high": 0.4932,
     "last": 0.5085,
     "pace": 0.5003,
-    "composite": 0.4782
+    "composite": 0.4827
    },
    "tmax_conf": false,
    "top_conf": false,
@@ -22387,20 +22917,20 @@
    "neutral": true,
    "start": "2026-12-05T01:00:00.000Z",
    "first_saved": "2026-11-28T08:02:20+00:00",
-   "ours": 3.87,
+   "ours": 3.92,
    "line": 2.5,
    "open": 2.5,
    "inj_home": 0.0,
    "inj_away": 0.03,
-   "ppa_margin": 6.51,
+   "ppa_margin": 6.66,
    "pick_last_ats": -0.5,
    "opp_last_ats": 7.2,
-   "conf": 0.5131,
-   "saved_at": "2026-11-28T17:39:44+00:00",
+   "conf": 0.5127,
+   "saved_at": "2026-11-28T23:45:27+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.4989,
-    "eff": 0.4926,
+    "eff": 0.4923,
     "last_ats": 0.504,
     "move": 0.5,
     "rest": 0.4965,
@@ -22408,9 +22938,9 @@
     "home": 0.5,
     "last_margin": 0.4995,
     "cover_form": 0.4865,
-    "composite": 0.5131
+    "composite": 0.5127
    },
-   "total": 59.5,
+   "total": 60.5,
    "ours_total": 60,
    "tconf": null,
    "tfeat": {
@@ -22422,11 +22952,11 @@
    },
    "tens": {
     "form": 0.4693,
-    "gap": 0.5006,
-    "high": 0.4877,
+    "gap": 0.4994,
+    "high": 0.485,
     "last": 0.4902,
     "pace": 0.4992,
-    "composite": 0.4598
+    "composite": 0.4561
    },
    "tmax_conf": false,
    "top_conf": false,
@@ -22442,46 +22972,46 @@
    "neutral": true,
    "start": "2026-12-05T17:00:00.000Z",
    "first_saved": "2026-11-28T17:39:44+00:00",
-   "ours": 2.16,
+   "ours": 2.82,
    "line": 2.5,
    "open": 3.0,
-   "inj_home": 0.33,
+   "inj_home": 0.04,
    "inj_away": 0.85,
-   "ppa_margin": 1.33,
-   "pick_last_ats": -1.2,
-   "opp_last_ats": -13.5,
-   "conf": 0.5135,
-   "saved_at": "2026-11-28T17:39:44+00:00",
+   "ppa_margin": 2.84,
+   "pick_last_ats": 9.5,
+   "opp_last_ats": -1.2,
+   "conf": 0.5154,
+   "saved_at": "2026-11-28T23:45:27+00:00",
    "max_conf": false,
    "sens": {
-    "model": 0.5003,
-    "eff": 0.5022,
-    "last_ats": 0.5063,
+    "model": 0.4998,
+    "eff": 0.4994,
+    "last_ats": 0.4945,
     "move": 0.4987,
-    "rest": 0.4982,
+    "rest": 0.4877,
     "fav": 0.4984,
     "home": 0.5,
-    "last_margin": 0.502,
-    "cover_form": 0.5145,
-    "composite": 0.4865
+    "last_margin": 0.498,
+    "cover_form": 0.5114,
+    "composite": 0.5154
    },
    "total": 57.5,
-   "ours_total": 60,
+   "ours_total": 61,
    "tconf": null,
    "tfeat": {
-    "last_h": -14.2,
+    "last_h": 0.8,
     "last_a": 23.2,
-    "form_h": 0.769,
+    "form_h": 0.786,
     "form_a": 0.538,
-    "pace": 68.5
+    "pace": 68.6
    },
    "tens": {
-    "form": 0.4735,
-    "gap": 0.5028,
+    "form": 0.4721,
+    "gap": 0.5039,
     "high": 0.4932,
-    "last": 0.4979,
+    "last": 0.4945,
     "pace": 0.4987,
-    "composite": 0.476
+    "composite": 0.4759
    },
    "tmax_conf": false,
    "top_conf": true,
