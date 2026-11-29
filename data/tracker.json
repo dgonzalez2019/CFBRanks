@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T07:40:45+00:00",
+ "updated": "2026-11-29T17:58:15+00:00",
  "model": "Matchup model with last-season prior, passing/rushing efficiency and players listed Out",
  "games": [
   {
@@ -23348,7 +23348,7 @@
    "pick_last_ats": 17.0,
    "opp_last_ats": 3.2,
    "conf": 0.5105,
-   "saved_at": "2026-11-29T07:40:45+00:00",
+   "saved_at": "2026-11-29T17:58:15+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.5021,
@@ -23403,7 +23403,7 @@
    "pick_last_ats": -2.5,
    "opp_last_ats": -0.5,
    "conf": 0.5101,
-   "saved_at": "2026-11-29T07:40:45+00:00",
+   "saved_at": "2026-11-29T17:58:15+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.502,
@@ -23458,7 +23458,7 @@
    "pick_last_ats": -0.5,
    "opp_last_ats": 7.2,
    "conf": 0.5124,
-   "saved_at": "2026-11-29T07:40:45+00:00",
+   "saved_at": "2026-11-29T17:58:15+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.4988,
@@ -23513,7 +23513,7 @@
    "pick_last_ats": 9.8,
    "opp_last_ats": 9.5,
    "conf": 0.5153,
-   "saved_at": "2026-11-29T07:40:45+00:00",
+   "saved_at": "2026-11-29T17:58:15+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.5014,
@@ -23546,8 +23546,118 @@
     "composite": 0.4767
    },
    "tmax_conf": false,
+   "top_conf": false,
+   "top5": false,
+   "ttop_conf": false,
+   "ttop5": false
+  },
+  {
+   "key": "14|Georgia|Texas",
+   "week": 14,
+   "home": "Georgia",
+   "away": "Texas",
+   "neutral": true,
+   "start": "2026-12-05T21:00:00.000Z",
+   "first_saved": "2026-11-29T17:58:15+00:00",
+   "ours": 6.87,
+   "line": 9.5,
+   "open": 9.5,
+   "inj_home": 0.0,
+   "inj_away": 0.55,
+   "ppa_margin": 13.23,
+   "pick_last_ats": -0.0,
+   "opp_last_ats": 25.5,
+   "conf": 0.5452,
+   "saved_at": "2026-11-29T17:58:15+00:00",
+   "max_conf": false,
+   "sens": {
+    "model": 0.502,
+    "eff": 0.4931,
+    "last_ats": 0.4869,
+    "move": 0.5,
+    "rest": 0.5,
+    "fav": 0.4941,
+    "home": 0.5,
+    "last_margin": 0.492,
+    "cover_form": 0.4731,
+    "composite": 0.4548
+   },
+   "total": 44.5,
+   "ours_total": 45,
+   "tconf": null,
+   "tfeat": {
+    "last_h": 7.5,
+    "last_a": -19.5,
+    "form_h": 0.643,
+    "form_a": 0.429,
+    "pace": 64.4
+   },
+   "tens": {
+    "form": 0.4938,
+    "gap": 0.5006,
+    "high": 0.5286,
+    "last": 0.5027,
+    "pace": 0.5026,
+    "composite": 0.517
+   },
+   "tmax_conf": false,
    "top_conf": true,
    "top5": true,
+   "ttop_conf": false,
+   "ttop5": false
+  },
+  {
+   "key": "14|UTSA|North Texas",
+   "week": 14,
+   "home": "UTSA",
+   "away": "North Texas",
+   "neutral": false,
+   "start": "2026-12-06T01:00:00.000Z",
+   "first_saved": "2026-11-29T17:58:15+00:00",
+   "ours": -0.8,
+   "line": 7.5,
+   "open": 7.5,
+   "inj_home": 0.05,
+   "inj_away": 0.05,
+   "ppa_margin": -4.0,
+   "pick_last_ats": 12.2,
+   "opp_last_ats": 7.2,
+   "conf": 0.4814,
+   "saved_at": "2026-11-29T17:58:15+00:00",
+   "max_conf": false,
+   "sens": {
+    "model": 0.5065,
+    "eff": 0.5213,
+    "last_ats": 0.5026,
+    "move": 0.5,
+    "rest": 0.5018,
+    "fav": 0.4953,
+    "home": 0.5013,
+    "last_margin": 0.5014,
+    "cover_form": 0.5,
+    "composite": 0.5186
+   },
+   "total": 53.5,
+   "ours_total": 67,
+   "tconf": null,
+   "tfeat": {
+    "last_h": -5.8,
+    "last_a": -14.2,
+    "form_h": 0.5,
+    "form_a": 0.643,
+    "pace": 69.8
+   },
+   "tens": {
+    "form": 0.4877,
+    "gap": 0.515,
+    "high": 0.5041,
+    "last": 0.5046,
+    "pace": 0.4976,
+    "composite": 0.5264
+   },
+   "tmax_conf": false,
+   "top_conf": false,
+   "top5": false,
    "ttop_conf": false,
    "ttop5": false
   }
