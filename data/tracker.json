@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T23:45:27+00:00",
+ "updated": "2026-11-29T07:40:45+00:00",
  "model": "Matchup model with last-season prior, passing/rushing efficiency and players listed Out",
  "games": [
   {
@@ -19462,7 +19462,26 @@
    "ttop_conf": false,
    "ttop5": false,
    "max_conf": false,
-   "tmax_conf": false
+   "tmax_conf": false,
+   "home_pts": 23,
+   "away_pts": 30,
+   "results": {
+    "model_close": "L",
+    "model_open": "L",
+    "fav37": null,
+    "top_conf": null,
+    "top5": null,
+    "ou_model": "W",
+    "ou_ens": "W",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 1.13,
+    "model_open": 0.88
+   }
   },
   {
    "key": "13|Clemson|South Carolina",
@@ -19517,7 +19536,26 @@
    "ttop_conf": false,
    "ttop5": false,
    "max_conf": true,
-   "tmax_conf": false
+   "tmax_conf": false,
+   "home_pts": 21,
+   "away_pts": 17,
+   "results": {
+    "model_close": "L",
+    "model_open": "L",
+    "fav37": "L",
+    "top_conf": "L",
+    "top5": "L",
+    "ou_model": "W",
+    "ou_ens": "W",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": "L",
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 1.27,
+    "model_open": 7.52
+   }
   },
   {
    "key": "13|Kentucky|Louisville",
@@ -19646,7 +19684,26 @@
    "ttop_conf": false,
    "ttop5": false,
    "max_conf": false,
-   "tmax_conf": false
+   "tmax_conf": false,
+   "home_pts": 27,
+   "away_pts": 33,
+   "results": {
+    "model_close": "W",
+    "model_open": "W",
+    "fav37": null,
+    "top_conf": null,
+    "top5": null,
+    "ou_model": "L",
+    "ou_ens": "L",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 1.02,
+    "model_open": 2.27
+   }
   },
   {
    "key": "13|Vanderbilt|Tennessee",
@@ -19701,7 +19758,26 @@
    "ttop_conf": false,
    "ttop5": false,
    "max_conf": false,
-   "tmax_conf": false
+   "tmax_conf": false,
+   "home_pts": 12,
+   "away_pts": 26,
+   "results": {
+    "model_close": "L",
+    "model_open": "W",
+    "fav37": null,
+    "top_conf": null,
+    "top5": null,
+    "ou_model": "W",
+    "ou_ens": "W",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 0.7,
+    "model_open": 5.55
+   }
   },
   {
    "key": "13|Wake Forest|Duke",
@@ -19756,7 +19832,26 @@
    "ttop_conf": false,
    "ttop5": false,
    "max_conf": false,
-   "tmax_conf": false
+   "tmax_conf": false,
+   "home_pts": 31,
+   "away_pts": 7,
+   "results": {
+    "model_close": "L",
+    "model_open": "W",
+    "fav37": null,
+    "top_conf": "L",
+    "top5": null,
+    "ou_model": "W",
+    "ou_ens": "W",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 1.51,
+    "model_open": 0.74
+   }
   },
   {
    "key": "13|Ball State|Central Michigan",
@@ -21587,7 +21682,26 @@
    "ttop_conf": false,
    "ttop5": false,
    "max_conf": false,
-   "tmax_conf": false
+   "tmax_conf": false,
+   "home_pts": 42,
+   "away_pts": 10,
+   "results": {
+    "model_close": "L",
+    "model_open": "W",
+    "fav37": null,
+    "top_conf": null,
+    "top5": null,
+    "ou_model": "W",
+    "ou_ens": "W",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 1.51,
+    "model_open": 1.74
+   }
   },
   {
    "key": "13|Bowling Green|Massachusetts",
@@ -21642,7 +21756,26 @@
    "ttop_conf": false,
    "ttop5": false,
    "max_conf": false,
-   "tmax_conf": false
+   "tmax_conf": false,
+   "home_pts": 13,
+   "away_pts": 16,
+   "results": {
+    "model_close": "W",
+    "model_open": "W",
+    "fav37": "L",
+    "top_conf": null,
+    "top5": null,
+    "ou_model": "L",
+    "ou_ens": "L",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 3.48,
+    "model_open": 2.23
+   }
   },
   {
    "key": "13|Delaware|Jacksonville State",
@@ -21697,7 +21830,26 @@
    "ttop_conf": false,
    "ttop5": false,
    "max_conf": false,
-   "tmax_conf": false
+   "tmax_conf": false,
+   "home_pts": 14,
+   "away_pts": 28,
+   "results": {
+    "model_close": "W",
+    "model_open": "W",
+    "fav37": "L",
+    "top_conf": null,
+    "top5": null,
+    "ou_model": "W",
+    "ou_ens": "W",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 3.46,
+    "model_open": 2.46
+   }
   },
   {
    "key": "13|Georgia|Georgia Tech",
@@ -21752,7 +21904,26 @@
    "ttop_conf": false,
    "ttop5": false,
    "max_conf": false,
-   "tmax_conf": false
+   "tmax_conf": false,
+   "home_pts": 63,
+   "away_pts": 0,
+   "results": {
+    "model_close": "L",
+    "model_open": "L",
+    "fav37": null,
+    "top_conf": null,
+    "top5": null,
+    "ou_model": "W",
+    "ou_ens": "W",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 3.95,
+    "model_open": 3.45
+   }
   },
   {
    "key": "13|Maryland|Penn State",
@@ -21807,7 +21978,26 @@
    "ttop_conf": false,
    "ttop5": false,
    "max_conf": false,
-   "tmax_conf": false
+   "tmax_conf": false,
+   "home_pts": 26,
+   "away_pts": 27,
+   "results": {
+    "model_close": "W",
+    "model_open": "W",
+    "fav37": null,
+    "top_conf": null,
+    "top5": null,
+    "ou_model": "W",
+    "ou_ens": "W",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 1.16,
+    "model_open": 0.66
+   }
   },
   {
    "key": "13|Northern Illinois|UTEP",
@@ -21862,7 +22052,26 @@
    "ttop_conf": false,
    "ttop5": false,
    "max_conf": false,
-   "tmax_conf": false
+   "tmax_conf": false,
+   "home_pts": 31,
+   "away_pts": 24,
+   "results": {
+    "model_close": "L",
+    "model_open": "L",
+    "fav37": null,
+    "top_conf": null,
+    "top5": null,
+    "ou_model": "W",
+    "ou_ens": "W",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 1.1,
+    "model_open": 0.1
+   }
   },
   {
    "key": "13|South Florida|Tulane",
@@ -21917,7 +22126,26 @@
    "ttop_conf": false,
    "ttop5": false,
    "max_conf": false,
-   "tmax_conf": false
+   "tmax_conf": false,
+   "home_pts": 34,
+   "away_pts": 24,
+   "results": {
+    "model_close": "W",
+    "model_open": "L",
+    "fav37": "W",
+    "top_conf": "W",
+    "top5": "W",
+    "ou_model": "L",
+    "ou_ens": "L",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 0.29,
+    "model_open": 0.21
+   }
   },
   {
    "key": "13|Stanford|SMU",
@@ -21972,7 +22200,26 @@
    "ttop_conf": false,
    "ttop5": false,
    "max_conf": false,
-   "tmax_conf": false
+   "tmax_conf": false,
+   "home_pts": 35,
+   "away_pts": 34,
+   "results": {
+    "model_close": "L",
+    "model_open": "W",
+    "fav37": "L",
+    "top_conf": null,
+    "top5": null,
+    "ou_model": "L",
+    "ou_ens": "L",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 0.44,
+    "model_open": 1.31
+   }
   },
   {
    "key": "13|UCLA|USC",
@@ -22027,7 +22274,26 @@
    "ttop_conf": false,
    "ttop5": false,
    "max_conf": false,
-   "tmax_conf": false
+   "tmax_conf": false,
+   "home_pts": 10,
+   "away_pts": 45,
+   "results": {
+    "model_close": "L",
+    "model_open": "L",
+    "fav37": null,
+    "top_conf": null,
+    "top5": null,
+    "ou_model": "W",
+    "ou_ens": "W",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 11.46,
+    "model_open": 15.46
+   }
   },
   {
    "key": "13|North Texas|UAB",
@@ -22082,7 +22348,26 @@
    "ttop_conf": false,
    "ttop5": false,
    "max_conf": false,
-   "tmax_conf": false
+   "tmax_conf": false,
+   "home_pts": 23,
+   "away_pts": 8,
+   "results": {
+    "model_close": "L",
+    "model_open": "L",
+    "fav37": "W",
+    "top_conf": null,
+    "top5": null,
+    "ou_model": "L",
+    "ou_ens": "L",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 1.01,
+    "model_open": 2.51
+   }
   },
   {
    "key": "13|Missouri|Oklahoma",
@@ -22137,7 +22422,26 @@
    "ttop_conf": false,
    "ttop5": false,
    "max_conf": false,
-   "tmax_conf": false
+   "tmax_conf": false,
+   "home_pts": 31,
+   "away_pts": 34,
+   "results": {
+    "model_close": "L",
+    "model_open": "L",
+    "fav37": null,
+    "top_conf": null,
+    "top5": null,
+    "ou_model": "W",
+    "ou_ens": "W",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 2.82,
+    "model_open": 2.57
+   }
   },
   {
    "key": "13|Rutgers|Michigan State",
@@ -22192,7 +22496,26 @@
    "ttop_conf": false,
    "ttop5": false,
    "max_conf": false,
-   "tmax_conf": false
+   "tmax_conf": false,
+   "home_pts": 21,
+   "away_pts": 25,
+   "results": {
+    "model_close": "L",
+    "model_open": "L",
+    "fav37": "W",
+    "top_conf": null,
+    "top5": null,
+    "ou_model": "L",
+    "ou_ens": "L",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 3.89,
+    "model_open": 4.89
+   }
   },
   {
    "key": "13|Colorado State|Boise State",
@@ -22247,7 +22570,26 @@
    "ttop_conf": false,
    "ttop5": false,
    "max_conf": false,
-   "tmax_conf": false
+   "tmax_conf": false,
+   "home_pts": 28,
+   "away_pts": 49,
+   "results": {
+    "model_close": "P",
+    "model_open": "W",
+    "fav37": null,
+    "top_conf": null,
+    "top5": null,
+    "ou_model": "W",
+    "ou_ens": "W",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 1.78,
+    "model_open": 2.03
+   }
   },
   {
    "key": "13|Oklahoma State|Kansas",
@@ -22302,7 +22644,26 @@
    "ttop_conf": false,
    "ttop5": false,
    "max_conf": false,
-   "tmax_conf": false
+   "tmax_conf": false,
+   "home_pts": 49,
+   "away_pts": 47,
+   "results": {
+    "model_close": "L",
+    "model_open": "W",
+    "fav37": null,
+    "top_conf": "L",
+    "top5": null,
+    "ou_model": "W",
+    "ou_ens": "W",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 0.12,
+    "model_open": 0.88
+   }
   },
   {
    "key": "13|Washington State|San Diego State",
@@ -22357,7 +22718,26 @@
    "ttop_conf": false,
    "ttop5": false,
    "max_conf": false,
-   "tmax_conf": false
+   "tmax_conf": false,
+   "home_pts": 20,
+   "away_pts": 14,
+   "results": {
+    "model_close": "L",
+    "model_open": "W",
+    "fav37": "W",
+    "top_conf": null,
+    "top5": null,
+    "ou_model": "L",
+    "ou_ens": "L",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 1.13,
+    "model_open": 3.12
+   }
   },
   {
    "key": "13|Indiana|Purdue",
@@ -22412,7 +22792,26 @@
    "ttop_conf": false,
    "ttop5": false,
    "max_conf": false,
-   "tmax_conf": false
+   "tmax_conf": false,
+   "home_pts": 41,
+   "away_pts": 14,
+   "results": {
+    "model_close": "L",
+    "model_open": "W",
+    "fav37": null,
+    "top_conf": null,
+    "top5": null,
+    "ou_model": "L",
+    "ou_ens": "L",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 0.24,
+    "model_open": 0.76
+   }
   },
   {
    "key": "13|California|Pittsburgh",
@@ -22467,7 +22866,26 @@
    "ttop_conf": false,
    "ttop5": false,
    "max_conf": false,
-   "tmax_conf": false
+   "tmax_conf": false,
+   "home_pts": 41,
+   "away_pts": 17,
+   "results": {
+    "model_close": "W",
+    "model_open": "L",
+    "fav37": null,
+    "top_conf": null,
+    "top5": null,
+    "ou_model": "L",
+    "ou_ens": "L",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 0.53,
+    "model_open": 7.72
+   }
   },
   {
    "key": "13|Arizona|Arizona State",
@@ -22522,7 +22940,26 @@
    "ttop_conf": false,
    "ttop5": false,
    "max_conf": false,
-   "tmax_conf": false
+   "tmax_conf": false,
+   "home_pts": 42,
+   "away_pts": 21,
+   "results": {
+    "model_close": "W",
+    "model_open": "W",
+    "fav37": null,
+    "top_conf": null,
+    "top5": null,
+    "ou_model": "W",
+    "ou_ens": "W",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 1.53,
+    "model_open": 5.03
+   }
   },
   {
    "key": "13|UNLV|Nevada",
@@ -22577,7 +23014,26 @@
    "ttop_conf": false,
    "ttop5": false,
    "max_conf": false,
-   "tmax_conf": false
+   "tmax_conf": false,
+   "home_pts": 34,
+   "away_pts": 14,
+   "results": {
+    "model_close": "W",
+    "model_open": "W",
+    "fav37": null,
+    "top_conf": null,
+    "top5": null,
+    "ou_model": "L",
+    "ou_ens": "L",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 2.89,
+    "model_open": 2.39
+   }
   },
   {
    "key": "13|Houston|Baylor",
@@ -22632,7 +23088,26 @@
    "ttop_conf": false,
    "ttop5": false,
    "max_conf": false,
-   "tmax_conf": false
+   "tmax_conf": false,
+   "home_pts": 30,
+   "away_pts": 27,
+   "results": {
+    "model_close": "L",
+    "model_open": "W",
+    "fav37": "L",
+    "top_conf": null,
+    "top5": null,
+    "ou_model": "L",
+    "ou_ens": "L",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 0.74,
+    "model_open": 1.26
+   }
   },
   {
    "key": "13|Utah State|Texas State",
@@ -22687,7 +23162,26 @@
    "ttop_conf": false,
    "ttop5": false,
    "max_conf": false,
-   "tmax_conf": false
+   "tmax_conf": false,
+   "home_pts": 37,
+   "away_pts": 31,
+   "results": {
+    "model_close": "L",
+    "model_open": "L",
+    "fav37": "L",
+    "top_conf": null,
+    "top5": null,
+    "ou_model": "L",
+    "ou_ens": "L",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 2.07,
+    "model_open": 2.07
+   }
   },
   {
    "key": "13|Fresno State|Oregon State",
@@ -22742,7 +23236,26 @@
    "ttop_conf": false,
    "ttop5": false,
    "max_conf": false,
-   "tmax_conf": false
+   "tmax_conf": false,
+   "home_pts": 10,
+   "away_pts": 38,
+   "results": {
+    "model_close": "L",
+    "model_open": "W",
+    "fav37": null,
+    "top_conf": null,
+    "top5": null,
+    "ou_model": "W",
+    "ou_ens": "W",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 0.38,
+    "model_open": 0.37
+   }
   },
   {
    "key": "13|Hawai'i|Sacramento State",
@@ -22797,7 +23310,26 @@
    "ttop_conf": false,
    "ttop5": false,
    "max_conf": false,
-   "tmax_conf": false
+   "tmax_conf": false,
+   "home_pts": 16,
+   "away_pts": 13,
+   "results": {
+    "model_close": "L",
+    "model_open": "L",
+    "fav37": null,
+    "top_conf": null,
+    "top5": null,
+    "ou_model": "L",
+    "ou_ens": "L",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 2.38,
+    "model_open": 2.38
+   }
   },
   {
    "key": "14|Liberty|Jacksonville State",
@@ -22807,46 +23339,46 @@
    "neutral": false,
    "start": "2026-12-05T00:00:00.000Z",
    "first_saved": "2026-11-28T23:45:27+00:00",
-   "ours": 13.34,
-   "line": 12.5,
+   "ours": 10.8,
+   "line": 13.5,
    "open": 12.5,
-   "inj_home": 0.8,
-   "inj_away": 1.96,
-   "ppa_margin": 14.38,
-   "pick_last_ats": 3.2,
-   "opp_last_ats": -7.2,
-   "conf": 0.5118,
-   "saved_at": "2026-11-28T23:45:27+00:00",
+   "inj_home": 0.54,
+   "inj_away": 0.0,
+   "ppa_margin": 13.82,
+   "pick_last_ats": 17.0,
+   "opp_last_ats": 3.2,
+   "conf": 0.5105,
+   "saved_at": "2026-11-29T07:40:45+00:00",
    "max_conf": false,
    "sens": {
-    "model": 0.4993,
-    "eff": 0.4965,
-    "last_ats": 0.4946,
-    "move": 0.5,
-    "rest": 0.4877,
-    "fav": 0.4922,
+    "model": 0.5021,
+    "eff": 0.4994,
+    "last_ats": 0.5071,
+    "move": 0.5026,
+    "rest": 0.5,
+    "fav": 0.4916,
     "home": 0.5013,
-    "last_margin": 0.4973,
-    "cover_form": 0.4762,
-    "composite": 0.5118
+    "last_margin": 0.4986,
+    "cover_form": 0.4798,
+    "composite": 0.4895
    },
    "total": 52.5,
    "ours_total": 45,
    "tconf": null,
    "tfeat": {
     "last_h": 27.5,
-    "last_a": -7.8,
+    "last_a": -15.5,
     "form_h": 0.429,
-    "form_a": 0.615,
-    "pace": 62.4
+    "form_a": 0.571,
+    "pace": 62.7
    },
    "tens": {
-    "form": 0.4962,
+    "form": 0.5,
     "gap": 0.4916,
     "high": 0.5068,
-    "last": 0.4955,
-    "pace": 0.5045,
-    "composite": 0.478
+    "last": 0.4973,
+    "pace": 0.5043,
+    "composite": 0.4825
    },
    "tmax_conf": false,
    "top_conf": false,
@@ -22862,46 +23394,46 @@
    "neutral": false,
    "start": "2026-12-05T01:00:00.000Z",
    "first_saved": "2026-11-28T08:02:20+00:00",
-   "ours": 13.87,
-   "line": 15.5,
+   "ours": 13.92,
+   "line": 16.5,
    "open": 15.5,
-   "inj_home": 0.21,
-   "inj_away": 0.77,
-   "ppa_margin": 11.84,
-   "pick_last_ats": 22.5,
-   "opp_last_ats": -22.5,
-   "conf": 0.4956,
-   "saved_at": "2026-11-28T23:45:27+00:00",
+   "inj_home": 0.02,
+   "inj_away": 0.0,
+   "ppa_margin": 13.35,
+   "pick_last_ats": -2.5,
+   "opp_last_ats": -0.5,
+   "conf": 0.5101,
+   "saved_at": "2026-11-29T07:40:45+00:00",
    "max_conf": false,
    "sens": {
-    "model": 0.5013,
-    "eff": 0.5068,
-    "last_ats": 0.5231,
-    "move": 0.5,
+    "model": 0.502,
+    "eff": 0.5058,
+    "last_ats": 0.499,
+    "move": 0.5026,
     "rest": 0.5,
-    "fav": 0.4904,
+    "fav": 0.4897,
     "home": 0.5013,
-    "last_margin": 0.5006,
+    "last_margin": 0.4959,
     "cover_form": 0.5,
-    "composite": 0.5044
+    "composite": 0.4899
    },
    "total": 57.5,
-   "ours_total": 60,
+   "ours_total": 59,
    "tconf": null,
    "tfeat": {
-    "last_h": -18.5,
-    "last_a": -18.5,
-    "form_h": 0.692,
-    "form_a": 0.538,
-    "pace": 66.9
+    "last_h": -0.5,
+    "last_a": -12.5,
+    "form_h": 0.643,
+    "form_a": 0.5,
+    "pace": 66.1
    },
    "tens": {
-    "form": 0.4801,
-    "gap": 0.5028,
+    "form": 0.4877,
+    "gap": 0.5017,
     "high": 0.4932,
-    "last": 0.5085,
-    "pace": 0.5003,
-    "composite": 0.4827
+    "last": 0.503,
+    "pace": 0.5011,
+    "composite": 0.4846
    },
    "tmax_conf": false,
    "top_conf": false,
@@ -22917,20 +23449,20 @@
    "neutral": true,
    "start": "2026-12-05T01:00:00.000Z",
    "first_saved": "2026-11-28T08:02:20+00:00",
-   "ours": 3.92,
+   "ours": 4.0,
    "line": 2.5,
    "open": 2.5,
    "inj_home": 0.0,
    "inj_away": 0.03,
-   "ppa_margin": 6.66,
+   "ppa_margin": 6.79,
    "pick_last_ats": -0.5,
    "opp_last_ats": 7.2,
-   "conf": 0.5127,
-   "saved_at": "2026-11-28T23:45:27+00:00",
+   "conf": 0.5124,
+   "saved_at": "2026-11-29T07:40:45+00:00",
    "max_conf": false,
    "sens": {
-    "model": 0.4989,
-    "eff": 0.4923,
+    "model": 0.4988,
+    "eff": 0.492,
     "last_ats": 0.504,
     "move": 0.5,
     "rest": 0.4965,
@@ -22938,7 +23470,7 @@
     "home": 0.5,
     "last_margin": 0.4995,
     "cover_form": 0.4865,
-    "composite": 0.5127
+    "composite": 0.5124
    },
    "total": 60.5,
    "ours_total": 60,
@@ -22972,46 +23504,46 @@
    "neutral": true,
    "start": "2026-12-05T17:00:00.000Z",
    "first_saved": "2026-11-28T17:39:44+00:00",
-   "ours": 2.82,
-   "line": 2.5,
+   "ours": 1.24,
+   "line": 3.0,
    "open": 3.0,
    "inj_home": 0.04,
-   "inj_away": 0.85,
-   "ppa_margin": 2.84,
-   "pick_last_ats": 9.5,
-   "opp_last_ats": -1.2,
-   "conf": 0.5154,
-   "saved_at": "2026-11-28T23:45:27+00:00",
+   "inj_away": 0.18,
+   "ppa_margin": 2.33,
+   "pick_last_ats": 9.8,
+   "opp_last_ats": 9.5,
+   "conf": 0.5153,
+   "saved_at": "2026-11-29T07:40:45+00:00",
    "max_conf": false,
    "sens": {
-    "model": 0.4998,
-    "eff": 0.4994,
-    "last_ats": 0.4945,
-    "move": 0.4987,
-    "rest": 0.4877,
-    "fav": 0.4984,
+    "model": 0.5014,
+    "eff": 0.5012,
+    "last_ats": 0.5001,
+    "move": 0.5,
+    "rest": 0.5018,
+    "fav": 0.4981,
     "home": 0.5,
-    "last_margin": 0.498,
-    "cover_form": 0.5114,
-    "composite": 0.5154
+    "last_margin": 0.4985,
+    "cover_form": 0.5135,
+    "composite": 0.4847
    },
-   "total": 57.5,
+   "total": 58.5,
    "ours_total": 61,
    "tconf": null,
    "tfeat": {
     "last_h": 0.8,
-    "last_a": 23.2,
+    "last_a": -16.8,
     "form_h": 0.786,
-    "form_a": 0.538,
-    "pace": 68.6
+    "form_a": 0.5,
+    "pace": 68.3
    },
    "tens": {
-    "form": 0.4721,
-    "gap": 0.5039,
-    "high": 0.4932,
-    "last": 0.4945,
-    "pace": 0.4987,
-    "composite": 0.4759
+    "form": 0.4754,
+    "gap": 0.5028,
+    "high": 0.4904,
+    "last": 0.5037,
+    "pace": 0.4989,
+    "composite": 0.4767
    },
    "tmax_conf": false,
    "top_conf": true,
