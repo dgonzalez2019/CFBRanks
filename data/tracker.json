@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T09:57:13+00:00",
+ "updated": "2026-11-30T16:06:30+00:00",
  "model": "Matchup model with last-season prior, passing/rushing efficiency and players listed Out",
  "games": [
   {
@@ -12871,69 +12871,6 @@
    }
   },
   {
-   "key": "12|Oklahoma|Ole Miss",
-   "week": 12,
-   "home": "Oklahoma",
-   "away": "Ole Miss",
-   "neutral": false,
-   "start": "2026-11-15T18:00:00.000Z",
-   "first_saved": "2026-11-14T15:52:42+00:00",
-   "ours": 0.08,
-   "line": 2.75,
-   "open": 1.0,
-   "inj_home": 0.27,
-   "inj_away": 1.54,
-   "ppa_margin": 1.49,
-   "pick_last_ats": -31.5,
-   "opp_last_ats": 20.8,
-   "conf": 0.5298,
-   "saved_at": "2026-11-14T15:52:42+00:00",
-   "sens": {
-    "model": 0.5021,
-    "eff": 0.5023,
-    "last_ats": 0.4732,
-    "move": 0.5046,
-    "rest": 0.5,
-    "fav": 0.4983,
-    "home": 0.5013,
-    "last_margin": 0.4923,
-    "cover_form": 0.5,
-    "composite": 0.4702
-   },
-   "total": 49.25,
-   "ours_total": 49,
-   "tconf": 0.5134,
-   "tfeat": {
-    "last_h": -16.0,
-    "last_a": -7.5,
-    "form_h": 0.364,
-    "form_a": 0.545,
-    "pace": 68.7
-   },
-   "tconf_model": 0.4749,
-   "tside": 1,
-   "tens": {
-    "form": 0.5078,
-    "gap": 0.4997,
-    "high": 0.5157,
-    "last": 0.5054,
-    "pace": 0.4986,
-    "composite": 0.5251
-   },
-   "tw": {
-    "form": 0.223,
-    "gap": 0.007,
-    "high": 0.7415,
-    "last": 0.0109,
-    "pace": 0.0174,
-    "composite": 0.0003
-   },
-   "top_conf": false,
-   "top5": false,
-   "ttop_conf": false,
-   "ttop5": false
-  },
-  {
    "key": "12|Western Michigan|Eastern Michigan",
    "week": 12,
    "home": "Western Michigan",
@@ -23348,7 +23285,7 @@
    "pick_last_ats": 36.8,
    "opp_last_ats": -36.8,
    "conf": 0.4933,
-   "saved_at": "2026-11-30T09:57:13+00:00",
+   "saved_at": "2026-11-30T16:06:30+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.4991,
@@ -23403,7 +23340,7 @@
    "pick_last_ats": 17.0,
    "opp_last_ats": 3.2,
    "conf": 0.5095,
-   "saved_at": "2026-11-30T09:57:13+00:00",
+   "saved_at": "2026-11-30T16:06:30+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.5023,
@@ -23458,7 +23395,7 @@
    "pick_last_ats": -2.5,
    "opp_last_ats": -0.5,
    "conf": 0.512,
-   "saved_at": "2026-11-30T09:57:13+00:00",
+   "saved_at": "2026-11-30T16:06:30+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.5016,
@@ -23513,7 +23450,7 @@
    "pick_last_ats": -0.5,
    "opp_last_ats": 7.2,
    "conf": 0.5121,
-   "saved_at": "2026-11-30T09:57:13+00:00",
+   "saved_at": "2026-11-30T16:06:30+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.4988,
@@ -23568,7 +23505,7 @@
    "pick_last_ats": 15.8,
    "opp_last_ats": -3.0,
    "conf": 0.5065,
-   "saved_at": "2026-11-30T09:57:13+00:00",
+   "saved_at": "2026-11-30T16:06:30+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.4971,
@@ -23582,7 +23519,7 @@
     "cover_form": 0.4731,
     "composite": 0.5065
    },
-   "total": 39.5,
+   "total": 39.75,
    "ours_total": 44,
    "tconf": null,
    "tfeat": {
@@ -23594,11 +23531,11 @@
    },
    "tens": {
     "form": 0.5185,
-    "gap": 0.505,
-    "high": 0.5422,
+    "gap": 0.5047,
+    "high": 0.5415,
     "last": 0.4894,
     "pace": 0.5031,
-    "composite": 0.5554
+    "composite": 0.5543
    },
    "tmax_conf": false,
    "top_conf": false,
@@ -23623,7 +23560,7 @@
    "pick_last_ats": -0.5,
    "opp_last_ats": 0.5,
    "conf": 0.5078,
-   "saved_at": "2026-11-30T09:57:13+00:00",
+   "saved_at": "2026-11-30T16:06:30+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.5018,
@@ -23670,27 +23607,27 @@
    "start": "2026-12-05T17:00:00.000Z",
    "first_saved": "2026-11-28T17:39:44+00:00",
    "ours": 1.24,
-   "line": 3.25,
+   "line": 3.5,
    "open": 3.0,
    "inj_home": 0.04,
    "inj_away": 0.18,
    "ppa_margin": 2.52,
    "pick_last_ats": 9.8,
    "opp_last_ats": 9.5,
-   "conf": 0.5147,
-   "saved_at": "2026-11-30T09:57:13+00:00",
+   "conf": 0.5137,
+   "saved_at": "2026-11-30T16:06:30+00:00",
    "max_conf": false,
    "sens": {
-    "model": 0.5016,
-    "eff": 0.5014,
+    "model": 0.5018,
+    "eff": 0.5018,
     "last_ats": 0.5001,
-    "move": 0.5007,
+    "move": 0.5013,
     "rest": 0.5018,
-    "fav": 0.498,
+    "fav": 0.4978,
     "home": 0.5,
     "last_margin": 0.4985,
     "cover_form": 0.5135,
-    "composite": 0.4853
+    "composite": 0.4863
    },
    "total": 58.5,
    "ours_total": 61,
@@ -23733,7 +23670,7 @@
    "pick_last_ats": -0.0,
    "opp_last_ats": 25.5,
    "conf": 0.5453,
-   "saved_at": "2026-11-30T09:57:13+00:00",
+   "saved_at": "2026-11-30T16:06:30+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.502,
@@ -23780,29 +23717,29 @@
    "start": "2026-12-06T01:00:00.000Z",
    "first_saved": "2026-11-30T00:26:41+00:00",
    "ours": -7.57,
-   "line": -13.5,
+   "line": -14.25,
    "open": -13.75,
    "inj_home": 0.01,
    "inj_away": 0.19,
    "ppa_margin": -6.78,
    "pick_last_ats": -30.8,
    "opp_last_ats": 3.2,
-   "conf": 0.5075,
-   "saved_at": "2026-11-30T09:57:13+00:00",
+   "conf": 0.5047,
+   "saved_at": "2026-11-30T16:06:30+00:00",
    "max_conf": false,
    "sens": {
-    "model": 0.4954,
-    "eff": 0.4875,
+    "model": 0.4948,
+    "eff": 0.4861,
     "last_ats": 0.5174,
-    "move": 0.5007,
+    "move": 0.4987,
     "rest": 0.5,
-    "fav": 0.5084,
+    "fav": 0.5089,
     "home": 0.5,
     "last_margin": 0.5094,
     "cover_form": 0.4597,
-    "composite": 0.5075
+    "composite": 0.5047
    },
-   "total": 38.75,
+   "total": 39.0,
    "ours_total": 38,
    "tconf": null,
    "tfeat": {
@@ -23814,11 +23751,11 @@
    },
    "tens": {
     "form": 0.5123,
-    "gap": 0.4992,
-    "high": 0.5442,
+    "gap": 0.4989,
+    "high": 0.5436,
     "last": 0.4975,
     "pace": 0.5037,
-    "composite": 0.5427
+    "composite": 0.5416
    },
    "tmax_conf": false,
    "top_conf": false,
@@ -23843,7 +23780,7 @@
    "pick_last_ats": 12.2,
    "opp_last_ats": 7.2,
    "conf": 0.4814,
-   "saved_at": "2026-11-30T09:57:13+00:00",
+   "saved_at": "2026-11-30T16:06:30+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.5065,
