@@ -198,6 +198,11 @@ for r in lines:
     wk, home, away, neutral, spread, total, hp, ap, start = r[:9]
     opening = r[10] if len(r) > 10 else None
     key = f"{wk}|{home}|{away}"; t = track.get(key); k = when(start)
+    if t is None and start:   # the data source can renumber a game's week or move its kickoff after we saved it
+        near = lambda g: g.get("start") and abs((when(g["start"]) - when(start)).total_seconds()) < 4 * 86400
+        old = next((g for g in track.values() if g["home"] == home and g["away"] == away and near(g) and "results" not in g), None)
+        if old:
+            track.pop(old["key"]); old.update(key=key, week=wk); track[key] = t = old
     if hp is None and k and now < k <= now + datetime.timedelta(days=WINDOW_DAYS):
         if home not in M["T"] or away not in M["T"] or spread is None: continue
         ih, ia = inj.get(home, 0.0), inj.get(away, 0.0)
@@ -274,6 +279,13 @@ for wk in {g["week"] for g in track.values()}:
         for g in wg:
             if "results" not in g and not (when(g["start"]) and when(g["start"]) <= now) and g.get("tconf") is not None:
                 g["ttop_conf"] = g["tconf"] >= TOP_ABS
+
+live_keys = {f"{r[0]}|{r[1]}|{r[2]}" for r in lines}
+for g in list(track.values()):   # leftover copies of a game the data source renumbered or moved (graded under its new key)
+    if "results" in g or g["key"] in live_keys or not g.get("start"): continue
+    if any(o is not g and "results" in o and o["home"] == g["home"] and o["away"] == g["away"] and o.get("start")
+           and abs((when(o["start"]) - when(g["start"])).total_seconds()) < 4 * 86400 for o in track.values()):
+        track.pop(g["key"])
 
 ordered = sorted(track.values(), key=lambda g: (g["start"] or "", g["key"]))
 OUT.write_text(json.dumps({"updated": stamp, "model": "Matchup model with last-season prior, passing/rushing efficiency "
