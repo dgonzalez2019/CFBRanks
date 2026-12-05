@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T20:50:15+00:00",
+ "updated": "2026-12-05T08:00:35+00:00",
  "model": "Matchup model with last-season prior, passing/rushing efficiency and players listed Out",
  "games": [
   {
@@ -23321,7 +23321,26 @@
    "top_conf": false,
    "top5": false,
    "ttop_conf": false,
-   "ttop5": false
+   "ttop5": false,
+   "home_pts": 41,
+   "away_pts": 17,
+   "results": {
+    "model_close": "W",
+    "model_open": "W",
+    "fav37": "W",
+    "top_conf": null,
+    "top5": null,
+    "ou_model": "W",
+    "ou_ens": "W",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 0.1,
+    "model_open": 0.1
+   }
   },
   {
    "key": "14|Liberty|Jacksonville State",
@@ -23376,7 +23395,26 @@
    "top_conf": false,
    "top5": false,
    "ttop_conf": false,
-   "ttop5": false
+   "ttop5": false,
+   "home_pts": 17,
+   "away_pts": 20,
+   "results": {
+    "model_close": "W",
+    "model_open": "W",
+    "fav37": null,
+    "top_conf": null,
+    "top5": null,
+    "ou_model": "W",
+    "ou_ens": "W",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 0.69,
+    "model_open": 2.19
+   }
   },
   {
    "key": "14|Boise State|San Diego State",
@@ -23431,7 +23469,26 @@
    "top_conf": false,
    "top5": false,
    "ttop_conf": false,
-   "ttop5": false
+   "ttop5": false,
+   "home_pts": 28,
+   "away_pts": 17,
+   "results": {
+    "model_close": "W",
+    "model_open": "W",
+    "fav37": null,
+    "top_conf": null,
+    "top5": null,
+    "ou_model": "L",
+    "ou_ens": "L",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 2.85,
+    "model_open": 1.6
+   }
   },
   {
    "key": "14|Utah|Texas Tech",
@@ -23486,7 +23543,26 @@
    "top_conf": false,
    "top5": false,
    "ttop_conf": false,
-   "ttop5": false
+   "ttop5": false,
+   "home_pts": 34,
+   "away_pts": 33,
+   "results": {
+    "model_close": "L",
+    "model_open": "L",
+    "fav37": null,
+    "top_conf": null,
+    "top5": null,
+    "ou_model": "L",
+    "ou_ens": "L",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 2.82,
+    "model_open": 1.57
+   }
   },
   {
    "key": "14|New Mexico|North Dakota State",
@@ -23541,7 +23617,26 @@
    "top_conf": false,
    "top5": false,
    "ttop_conf": false,
-   "ttop5": false
+   "ttop5": false,
+   "home_pts": 30,
+   "away_pts": 27,
+   "results": {
+    "model_close": "L",
+    "model_open": "L",
+    "fav37": null,
+    "top_conf": null,
+    "top5": null,
+    "ou_model": "W",
+    "ou_ens": "W",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 1.28,
+    "model_open": 4.03
+   }
   },
   {
    "key": "14|Buffalo|Toledo",
@@ -23551,16 +23646,16 @@
    "neutral": true,
    "start": "2026-12-05T17:00:00.000Z",
    "first_saved": "2026-11-30T00:26:41+00:00",
-   "ours": -10.03,
+   "ours": -10.06,
    "line": -7.5,
    "open": -7.5,
-   "inj_home": 0.08,
+   "inj_home": 0.09,
    "inj_away": 0.25,
-   "ppa_margin": -12.44,
+   "ppa_margin": -12.45,
    "pick_last_ats": -0.5,
    "opp_last_ats": 0.5,
-   "conf": 0.5068,
-   "saved_at": "2026-12-04T20:50:15+00:00",
+   "conf": 0.5067,
+   "saved_at": "2026-12-05T08:00:35+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.502,
@@ -23572,7 +23667,7 @@
     "home": 0.5,
     "last_margin": 0.4992,
     "cover_form": 0.4865,
-    "composite": 0.4932
+    "composite": 0.4933
    },
    "total": 49.5,
    "ours_total": 48,
@@ -23606,19 +23701,19 @@
    "neutral": true,
    "start": "2026-12-05T17:00:00.000Z",
    "first_saved": "2026-11-28T17:39:44+00:00",
-   "ours": 1.64,
+   "ours": 1.71,
    "line": 3.0,
    "open": 3.0,
    "inj_home": 0.04,
-   "inj_away": 0.57,
-   "ppa_margin": 2.52,
+   "inj_away": 0.64,
+   "ppa_margin": 2.53,
    "pick_last_ats": 9.8,
    "opp_last_ats": 9.5,
-   "conf": 0.5165,
-   "saved_at": "2026-12-04T20:50:15+00:00",
+   "conf": 0.5166,
+   "saved_at": "2026-12-05T08:00:35+00:00",
    "max_conf": false,
    "sens": {
-    "model": 0.5011,
+    "model": 0.501,
     "eff": 0.5009,
     "last_ats": 0.5001,
     "move": 0.5,
@@ -23627,9 +23722,9 @@
     "home": 0.5,
     "last_margin": 0.4985,
     "cover_form": 0.5135,
-    "composite": 0.4835
+    "composite": 0.4834
    },
-   "total": 57.25,
+   "total": 58.25,
    "ours_total": 60,
    "tconf": null,
    "tfeat": {
@@ -23641,11 +23736,11 @@
    },
    "tens": {
     "form": 0.4754,
-    "gap": 0.5031,
-    "high": 0.4939,
+    "gap": 0.5019,
+    "high": 0.4911,
     "last": 0.5037,
     "pace": 0.4989,
-    "composite": 0.4803
+    "composite": 0.4757
    },
    "tmax_conf": false,
    "top_conf": false,
@@ -23662,29 +23757,29 @@
    "start": "2026-12-05T21:00:00.000Z",
    "first_saved": "2026-11-29T17:58:15+00:00",
    "ours": 6.98,
-   "line": 7.75,
+   "line": 8.25,
    "open": 9.25,
    "inj_home": 0.12,
    "inj_away": 0.78,
-   "ppa_margin": 13.27,
+   "ppa_margin": 13.28,
    "pick_last_ats": -0.0,
    "opp_last_ats": 25.5,
-   "conf": 0.5522,
-   "saved_at": "2026-12-04T20:50:15+00:00",
+   "conf": 0.5503,
+   "saved_at": "2026-12-05T08:00:35+00:00",
    "max_conf": true,
    "sens": {
-    "model": 0.5006,
-    "eff": 0.4897,
+    "model": 0.501,
+    "eff": 0.4907,
     "last_ats": 0.4869,
-    "move": 0.496,
+    "move": 0.4974,
     "rest": 0.5,
-    "fav": 0.4952,
+    "fav": 0.4949,
     "home": 0.5,
     "last_margin": 0.492,
     "cover_form": 0.4731,
-    "composite": 0.4478
+    "composite": 0.4497
    },
-   "total": 43.75,
+   "total": 43.5,
    "ours_total": 45,
    "tconf": null,
    "tfeat": {
@@ -23696,11 +23791,11 @@
    },
    "tens": {
     "form": 0.4938,
-    "gap": 0.5014,
-    "high": 0.5307,
+    "gap": 0.5017,
+    "high": 0.5314,
     "last": 0.5027,
     "pace": 0.5026,
-    "composite": 0.5205
+    "composite": 0.5216
    },
    "tmax_conf": false,
    "top_conf": true,
@@ -23716,28 +23811,28 @@
    "neutral": true,
    "start": "2026-12-06T01:00:00.000Z",
    "first_saved": "2026-12-02T10:51:19+00:00",
-   "ours": 7.68,
-   "line": 13.75,
+   "ours": 7.65,
+   "line": 14.0,
    "open": 13.75,
    "inj_home": 0.44,
    "inj_away": 0.37,
    "ppa_margin": 12.55,
    "pick_last_ats": -30.8,
    "opp_last_ats": 3.2,
-   "conf": 0.5166,
-   "saved_at": "2026-12-04T20:50:15+00:00",
+   "conf": 0.5156,
+   "saved_at": "2026-12-05T08:00:35+00:00",
    "max_conf": false,
    "sens": {
-    "model": 0.5047,
-    "eff": 0.5022,
+    "model": 0.5049,
+    "eff": 0.5027,
     "last_ats": 0.4826,
-    "move": 0.5,
+    "move": 0.5007,
     "rest": 0.5,
-    "fav": 0.4915,
+    "fav": 0.4913,
     "home": 0.5,
     "last_margin": 0.4906,
     "cover_form": 0.5403,
-    "composite": 0.4834
+    "composite": 0.4844
    },
    "total": 38.25,
    "ours_total": 37,
@@ -23826,30 +23921,30 @@
    "neutral": false,
    "start": "2026-12-06T01:00:00.000Z",
    "first_saved": "2026-11-29T17:58:15+00:00",
-   "ours": -0.7,
-   "line": 5.0,
+   "ours": -0.71,
+   "line": 4.5,
    "open": 7.5,
    "inj_home": 0.05,
    "inj_away": 0.15,
    "ppa_margin": -4.0,
    "pick_last_ats": 12.2,
    "opp_last_ats": 7.2,
-   "conf": 0.4912,
-   "saved_at": "2026-12-04T20:50:15+00:00",
+   "conf": 0.4931,
+   "saved_at": "2026-12-05T08:00:35+00:00",
    "max_conf": false,
    "sens": {
-    "model": 0.5044,
-    "eff": 0.5167,
+    "model": 0.5041,
+    "eff": 0.5158,
     "last_ats": 0.5026,
-    "move": 0.4934,
+    "move": 0.4921,
     "rest": 0.5018,
-    "fav": 0.4969,
+    "fav": 0.4972,
     "home": 0.5013,
     "last_margin": 0.5014,
     "cover_form": 0.5,
-    "composite": 0.5088
+    "composite": 0.5069
    },
-   "total": 57.25,
+   "total": 57.5,
    "ours_total": 67,
    "tconf": null,
    "tfeat": {
@@ -23861,11 +23956,11 @@
    },
    "tens": {
     "form": 0.4877,
-    "gap": 0.5109,
-    "high": 0.4939,
+    "gap": 0.5106,
+    "high": 0.4932,
     "last": 0.5046,
     "pace": 0.4976,
-    "composite": 0.5092
+    "composite": 0.5081
    },
    "tmax_conf": false,
    "top_conf": false,
