@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T00:14:29+00:00",
+ "updated": "2026-12-06T07:50:20+00:00",
  "model": "Matchup model with last-season prior, passing/rushing efficiency and players listed Out",
  "games": [
   {
@@ -23839,7 +23839,26 @@
    "top_conf": true,
    "top5": true,
    "ttop_conf": false,
-   "ttop5": false
+   "ttop5": false,
+   "home_pts": 34,
+   "away_pts": 17,
+   "results": {
+    "model_close": "L",
+    "model_open": "L",
+    "fav37": null,
+    "top_conf": "L",
+    "top5": "L",
+    "ou_model": "W",
+    "ou_ens": "W",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": "L",
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 0.77,
+    "model_open": 2.27
+   }
   },
   {
    "key": "14|Indiana|UCLA",
@@ -23894,7 +23913,26 @@
    "top_conf": false,
    "top5": false,
    "ttop_conf": false,
-   "ttop5": false
+   "ttop5": false,
+   "home_pts": 31,
+   "away_pts": 21,
+   "results": {
+    "model_close": "W",
+    "model_open": "W",
+    "fav37": null,
+    "top_conf": null,
+    "top5": null,
+    "ou_model": "L",
+    "ou_ens": "L",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 6.56,
+    "model_open": 6.31
+   }
   },
   {
    "key": "14|UCLA|Indiana",
@@ -24004,7 +24042,26 @@
    "top_conf": false,
    "top5": false,
    "ttop_conf": false,
-   "ttop5": false
+   "ttop5": false,
+   "home_pts": 39,
+   "away_pts": 38,
+   "results": {
+    "model_close": "W",
+    "model_open": "W",
+    "fav37": null,
+    "top_conf": null,
+    "top5": null,
+    "ou_model": "W",
+    "ou_ens": "W",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 3.84,
+    "model_open": 7.34
+   }
   },
   {
    "key": "15|Army|Navy",
@@ -24019,11 +24076,11 @@
    "open": -2.5,
    "inj_home": 0.59,
    "inj_away": 0.0,
-   "ppa_margin": 2.83,
+   "ppa_margin": 2.84,
    "pick_last_ats": -14.8,
    "opp_last_ats": 13.5,
    "conf": 0.5422,
-   "saved_at": "2026-12-06T00:14:29+00:00",
+   "saved_at": "2026-12-06T07:50:20+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.502,
