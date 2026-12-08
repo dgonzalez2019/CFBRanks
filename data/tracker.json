@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T15:52:06+00:00",
+ "updated": "2026-12-08T16:35:43+00:00",
  "model": "Matchup model with last-season prior, passing/rushing efficiency and players listed Out",
  "games": [
   {
@@ -24080,7 +24080,7 @@
    "pick_last_ats": 13.5,
    "opp_last_ats": -14.8,
    "conf": 0.5017,
-   "saved_at": "2026-12-08T15:52:06+00:00",
+   "saved_at": "2026-12-08T16:35:43+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.4995,
