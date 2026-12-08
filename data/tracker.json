@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T16:53:54+00:00",
+ "updated": "2026-12-08T01:59:07+00:00",
  "model": "Matchup model with last-season prior, passing/rushing efficiency and players listed Out",
  "games": [
   {
@@ -24072,29 +24072,29 @@
    "start": "2026-12-12T20:00:00.000Z",
    "first_saved": "2026-12-06T00:14:29+00:00",
    "ours": -1.09,
-   "line": 1.25,
+   "line": -1.25,
    "open": -0.75,
    "inj_home": 0.59,
    "inj_away": 0.0,
    "ppa_margin": 2.84,
-   "pick_last_ats": -14.8,
-   "opp_last_ats": 13.5,
-   "conf": 0.5432,
-   "saved_at": "2026-12-07T16:53:54+00:00",
+   "pick_last_ats": 13.5,
+   "opp_last_ats": -14.8,
+   "conf": 0.5036,
+   "saved_at": "2026-12-08T01:59:07+00:00",
    "max_conf": false,
    "sens": {
-    "model": 0.5018,
-    "eff": 0.497,
+    "model": 0.4999,
+    "eff": 0.4924,
     "last_ats": 0.4855,
-    "move": 0.5053,
+    "move": 0.4987,
     "rest": 0.5,
-    "fav": 0.4992,
+    "fav": 0.5008,
     "home": 0.5,
     "last_margin": 0.4976,
     "cover_form": 0.5,
-    "composite": 0.4568
+    "composite": 0.5036
    },
-   "total": 37.25,
+   "total": 37.5,
    "ours_total": 51,
    "tconf": null,
    "tfeat": {
@@ -24106,11 +24106,11 @@
    },
    "tens": {
     "form": 0.4669,
-    "gap": 0.5153,
-    "high": 0.5483,
+    "gap": 0.515,
+    "high": 0.5476,
     "last": 0.4979,
     "pace": 0.5021,
-    "composite": 0.5379
+    "composite": 0.5367
    },
    "tmax_conf": false,
    "top_conf": true,
