@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T01:59:07+00:00",
+ "updated": "2026-12-08T15:52:06+00:00",
  "model": "Matchup model with last-season prior, passing/rushing efficiency and players listed Out",
  "games": [
   {
@@ -24072,27 +24072,27 @@
    "start": "2026-12-12T20:00:00.000Z",
    "first_saved": "2026-12-06T00:14:29+00:00",
    "ours": -1.09,
-   "line": -1.25,
+   "line": -1.75,
    "open": -0.75,
    "inj_home": 0.59,
    "inj_away": 0.0,
    "ppa_margin": 2.84,
    "pick_last_ats": 13.5,
    "opp_last_ats": -14.8,
-   "conf": 0.5036,
-   "saved_at": "2026-12-08T01:59:07+00:00",
+   "conf": 0.5017,
+   "saved_at": "2026-12-08T15:52:06+00:00",
    "max_conf": false,
    "sens": {
-    "model": 0.4999,
-    "eff": 0.4924,
+    "model": 0.4995,
+    "eff": 0.4915,
     "last_ats": 0.4855,
-    "move": 0.4987,
+    "move": 0.4974,
     "rest": 0.5,
-    "fav": 0.5008,
+    "fav": 0.5011,
     "home": 0.5,
     "last_margin": 0.4976,
     "cover_form": 0.5,
-    "composite": 0.5036
+    "composite": 0.5017
    },
    "total": 37.5,
    "ours_total": 51,
