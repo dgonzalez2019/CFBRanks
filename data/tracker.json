@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T21:21:28+00:00",
+ "updated": "2026-12-11T21:53:25+00:00",
  "model": "Matchup model with last-season prior, passing/rushing efficiency and players listed Out",
  "games": [
   {
@@ -24080,7 +24080,7 @@
    "pick_last_ats": 13.5,
    "opp_last_ats": -14.8,
    "conf": 0.4978,
-   "saved_at": "2026-12-11T21:21:28+00:00",
+   "saved_at": "2026-12-11T21:53:25+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.4987,
@@ -24127,27 +24127,27 @@
    "start": "2026-12-15T22:30:00.000Z",
    "first_saved": "2026-12-08T23:32:14+00:00",
    "ours": -0.76,
-   "line": 6.75,
+   "line": 6.5,
    "open": 7.25,
    "inj_home": 8.96,
    "inj_away": 0.47,
    "ppa_margin": 13.97,
    "pick_last_ats": 0.5,
    "opp_last_ats": -7.2,
-   "conf": 0.5139,
-   "saved_at": "2026-12-11T21:21:28+00:00",
+   "conf": 0.5149,
+   "saved_at": "2026-12-11T21:53:25+00:00",
    "max_conf": false,
    "sens": {
-    "model": 0.5058,
-    "eff": 0.4866,
+    "model": 0.5056,
+    "eff": 0.4861,
     "last_ats": 0.504,
-    "move": 0.4987,
+    "move": 0.498,
     "rest": 0.5018,
-    "fav": 0.4958,
+    "fav": 0.496,
     "home": 0.5,
     "last_margin": 0.5015,
     "cover_form": 0.5135,
-    "composite": 0.4861
+    "composite": 0.4851
    },
    "total": 53.5,
    "ours_total": 39,
@@ -24190,7 +24190,7 @@
    "pick_last_ats": 3.5,
    "opp_last_ats": 7.2,
    "conf": 0.4968,
-   "saved_at": "2026-12-11T21:21:28+00:00",
+   "saved_at": "2026-12-11T21:53:25+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.4974,
@@ -24245,7 +24245,7 @@
    "pick_last_ats": -29.5,
    "opp_last_ats": 3.5,
    "conf": 0.5155,
-   "saved_at": "2026-12-11T21:21:28+00:00",
+   "saved_at": "2026-12-11T21:53:25+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.4982,
@@ -24300,7 +24300,7 @@
    "pick_last_ats": 29.0,
    "opp_last_ats": 3.2,
    "conf": 0.5024,
-   "saved_at": "2026-12-11T21:21:28+00:00",
+   "saved_at": "2026-12-11T21:53:25+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.4987,
@@ -24355,7 +24355,7 @@
    "pick_last_ats": -19.8,
    "opp_last_ats": -14.8,
    "conf": 0.4955,
-   "saved_at": "2026-12-11T21:21:28+00:00",
+   "saved_at": "2026-12-11T21:53:25+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.4963,
