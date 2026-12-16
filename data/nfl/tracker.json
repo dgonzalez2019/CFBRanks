@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T10:05:10+00:00",
+ "updated": "2026-12-16T00:42:26+00:00",
  "model": "Matchup model with last-season prior, passing/rushing efficiency and players listed Out",
  "games": [
   {
@@ -7658,7 +7658,7 @@
    "start": "2026-12-18T01:15:00.000Z",
    "first_saved": "2026-12-11T05:52:08+00:00",
    "ours": -14.6,
-   "line": -11.5,
+   "line": -10.5,
    "open": null,
    "inj_home": 0.31,
    "inj_away": 0.0,
@@ -7666,21 +7666,21 @@
    "pick_last_ats": 10.5,
    "opp_last_ats": 26.0,
    "conf": null,
-   "saved_at": "2026-12-15T10:05:10+00:00",
+   "saved_at": "2026-12-16T00:42:26+00:00",
    "max_conf": false,
    "sens": {
-    "model": 0.5055,
-    "eff": 0.4838,
+    "model": 0.5072,
+    "eff": 0.4898,
     "last_ats": 0.4902,
     "rest": 0.5,
-    "fav": 0.5143,
+    "fav": 0.513,
     "home": 0.4934,
     "last_margin": 0.5001,
     "cover_form": 0.5582
    },
-   "total": 49.5,
+   "total": 50.5,
    "ours_total": 49,
-   "tconf": 0.5192,
+   "tconf": 0.5243,
    "tfeat": {
     "last_h": 15.5,
     "last_a": -7.5,
@@ -7690,11 +7690,11 @@
    },
    "tens": {
     "form": 0.5,
-    "gap": 0.5031,
-    "high": 0.5001,
+    "gap": 0.5092,
+    "high": 0.5002,
     "last": 0.4977,
     "pace": 0.5147,
-    "composite": 0.5242
+    "composite": 0.5293
    },
    "tmax_conf": false,
    "top_conf": false,
@@ -7704,8 +7704,8 @@
    "tside": 1,
    "tstack": {
     "form": -0.0141,
-    "gap": 0.0118,
-    "high": 0.0406,
+    "gap": 0.0223,
+    "high": 0.0501,
     "last": 0.0084,
     "pace": 0.0537
    },
@@ -7728,7 +7728,7 @@
    "pick_last_ats": 18.5,
    "opp_last_ats": -30.0,
    "conf": null,
-   "saved_at": "2026-12-15T10:05:10+00:00",
+   "saved_at": "2026-12-16T00:42:26+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.502,
@@ -7790,7 +7790,7 @@
    "pick_last_ats": -10.5,
    "opp_last_ats": 0.5,
    "conf": null,
-   "saved_at": "2026-12-15T10:05:10+00:00",
+   "saved_at": "2026-12-16T00:42:26+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.5011,
@@ -7852,7 +7852,7 @@
    "pick_last_ats": 12.5,
    "opp_last_ats": 11.0,
    "conf": null,
-   "saved_at": "2026-12-15T10:05:10+00:00",
+   "saved_at": "2026-12-16T00:42:26+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.5006,
@@ -7914,7 +7914,7 @@
    "pick_last_ats": 10.5,
    "opp_last_ats": -0.5,
    "conf": null,
-   "saved_at": "2026-12-15T10:05:10+00:00",
+   "saved_at": "2026-12-16T00:42:26+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.5083,
@@ -7926,9 +7926,9 @@
     "last_margin": 0.5,
     "cover_form": 0.4927
    },
-   "total": 43.5,
+   "total": 42.5,
    "ours_total": 43,
-   "tconf": 0.5287,
+   "tconf": 0.5237,
    "tfeat": {
     "last_h": 25.5,
     "last_a": 12.5,
@@ -7938,11 +7938,11 @@
    },
    "tens": {
     "form": 0.5097,
-    "gap": 0.5031,
-    "high": 0.5,
+    "gap": 0.4969,
+    "high": 0.4999,
     "last": 0.4888,
     "pace": 0.5216,
-    "composite": 0.5337
+    "composite": 0.5244
    },
    "tmax_conf": false,
    "top_conf": false,
@@ -7952,8 +7952,8 @@
    "tside": 1,
    "tstack": {
     "form": 0.0209,
-    "gap": 0.0118,
-    "high": -0.0168,
+    "gap": 0.0012,
+    "high": -0.0263,
     "last": 0.0429,
     "pace": 0.0792
    },
@@ -7968,7 +7968,7 @@
    "start": "2026-12-20T18:00:00.000Z",
    "first_saved": "2026-12-14T15:48:13+00:00",
    "ours": -5.09,
-   "line": -1.5,
+   "line": 3.5,
    "open": null,
    "inj_home": 1.09,
    "inj_away": 0.35,
@@ -7976,21 +7976,21 @@
    "pick_last_ats": 12.5,
    "opp_last_ats": -6.0,
    "conf": null,
-   "saved_at": "2026-12-15T10:05:10+00:00",
+   "saved_at": "2026-12-16T00:42:26+00:00",
    "max_conf": false,
    "sens": {
-    "model": 0.5063,
-    "eff": 0.5056,
+    "model": 0.5151,
+    "eff": 0.5356,
     "last_ats": 0.5117,
     "rest": 0.5034,
-    "fav": 0.5019,
+    "fav": 0.4957,
     "home": 0.4934,
     "last_margin": 0.4998,
     "cover_form": 0.5292
    },
-   "total": 45.5,
+   "total": 42.5,
    "ours_total": 43,
-   "tconf": 0.5031,
+   "tconf": 0.5182,
    "tfeat": {
     "last_h": -3.5,
     "last_a": -1.5,
@@ -8000,11 +8000,11 @@
    },
    "tens": {
     "form": 0.5,
-    "gap": 0.5153,
-    "high": 0.5,
+    "gap": 0.4969,
+    "high": 0.4999,
     "last": 0.5015,
     "pace": 0.4994,
-    "composite": 0.511
+    "composite": 0.4914
    },
    "tmax_conf": false,
    "top_conf": false,
@@ -8014,8 +8014,8 @@
    "tside": -1,
    "tstack": {
     "form": -0.0141,
-    "gap": 0.0329,
-    "high": 0.0023,
+    "gap": 0.0012,
+    "high": -0.0263,
     "last": -0.0066,
     "pace": -0.0036
    },
@@ -8030,7 +8030,7 @@
    "start": "2026-12-20T18:00:00.000Z",
    "first_saved": "2026-12-14T15:48:13+00:00",
    "ours": 0.51,
-   "line": 2.5,
+   "line": 3.0,
    "open": null,
    "inj_home": 0.0,
    "inj_away": 0.0,
@@ -8038,21 +8038,21 @@
    "pick_last_ats": 10.5,
    "opp_last_ats": -18.5,
    "conf": null,
-   "saved_at": "2026-12-15T10:05:10+00:00",
+   "saved_at": "2026-12-16T00:42:26+00:00",
    "max_conf": false,
    "sens": {
-    "model": 0.5035,
-    "eff": 0.5064,
+    "model": 0.5044,
+    "eff": 0.5094,
     "last_ats": 0.5183,
     "rest": 0.4983,
-    "fav": 0.4969,
+    "fav": 0.4963,
     "home": 0.4934,
     "last_margin": 0.4995,
     "cover_form": 0.5146
    },
-   "total": 39.5,
+   "total": 41.5,
    "ours_total": 41,
-   "tconf": 0.5434,
+   "tconf": 0.5334,
    "tfeat": {
     "last_h": 8.5,
     "last_a": 2.5,
@@ -8062,22 +8062,22 @@
    },
    "tens": {
     "form": 0.471,
-    "gap": 0.4908,
-    "high": 0.4998,
+    "gap": 0.5031,
+    "high": 0.4999,
     "last": 0.4968,
     "pace": 0.5061,
-    "composite": 0.4817
+    "composite": 0.4961
    },
    "tmax_conf": false,
    "top_conf": false,
    "top5": false,
    "ttop_conf": false,
-   "ttop5": true,
+   "ttop5": false,
    "tside": -1,
    "tstack": {
     "form": -0.1194,
-    "gap": -0.0093,
-    "high": -0.055,
+    "gap": 0.0118,
+    "high": -0.0359,
     "last": 0.0118,
     "pace": 0.0212
    },
@@ -8100,7 +8100,7 @@
    "pick_last_ats": -12.5,
    "opp_last_ats": -3.5,
    "conf": null,
-   "saved_at": "2026-12-15T10:05:10+00:00",
+   "saved_at": "2026-12-16T00:42:26+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.4944,
@@ -8162,7 +8162,7 @@
    "pick_last_ats": 3.5,
    "opp_last_ats": -11.0,
    "conf": null,
-   "saved_at": "2026-12-15T10:05:10+00:00",
+   "saved_at": "2026-12-16T00:42:26+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.4999,
@@ -8224,7 +8224,7 @@
    "pick_last_ats": 30.0,
    "opp_last_ats": 2.5,
    "conf": null,
-   "saved_at": "2026-12-15T10:05:10+00:00",
+   "saved_at": "2026-12-16T00:42:26+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.508,
@@ -8286,7 +8286,7 @@
    "pick_last_ats": -10.5,
    "opp_last_ats": 6.0,
    "conf": null,
-   "saved_at": "2026-12-15T10:05:10+00:00",
+   "saved_at": "2026-12-16T00:42:26+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.5057,
@@ -8340,7 +8340,7 @@
    "start": "2026-12-20T21:05:00.000Z",
    "first_saved": "2026-12-14T15:48:13+00:00",
    "ours": -1.84,
-   "line": -3.5,
+   "line": -4.5,
    "open": null,
    "inj_home": 0.0,
    "inj_away": 0.06,
@@ -8348,14 +8348,14 @@
    "pick_last_ats": 4.5,
    "opp_last_ats": 1.0,
    "conf": null,
-   "saved_at": "2026-12-15T10:05:10+00:00",
+   "saved_at": "2026-12-16T00:42:26+00:00",
    "max_conf": false,
    "sens": {
-    "model": 0.4971,
-    "eff": 0.4783,
+    "model": 0.4953,
+    "eff": 0.4723,
     "last_ats": 0.4978,
     "rest": 0.5118,
-    "fav": 0.5043,
+    "fav": 0.5056,
     "home": 0.4934,
     "last_margin": 0.5,
     "cover_form": 0.5146
@@ -8410,7 +8410,7 @@
    "pick_last_ats": -26.0,
    "opp_last_ats": -1.0,
    "conf": null,
-   "saved_at": "2026-12-15T10:05:10+00:00",
+   "saved_at": "2026-12-16T00:42:26+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.4995,
@@ -8422,9 +8422,9 @@
     "last_margin": 0.4997,
     "cover_form": 0.5146
    },
-   "total": 45.5,
+   "total": 44.5,
    "ours_total": 52,
-   "tconf": 0.5411,
+   "tconf": 0.5461,
    "tfeat": {
     "last_h": 15.5,
     "last_a": 2.5,
@@ -8434,22 +8434,22 @@
    },
    "tens": {
     "form": 0.471,
-    "gap": 0.4602,
+    "gap": 0.4541,
     "high": 0.5,
     "last": 0.4947,
     "pace": 0.5051,
-    "composite": 0.4694
+    "composite": 0.4643
    },
    "tmax_conf": false,
    "top_conf": false,
    "top5": false,
    "ttop_conf": false,
-   "ttop5": false,
+   "ttop5": true,
    "tside": -1,
    "tstack": {
     "form": -0.1194,
-    "gap": -0.0622,
-    "high": 0.0023,
+    "gap": -0.0727,
+    "high": -0.0072,
     "last": 0.0199,
     "pace": 0.0178
    },
@@ -8472,7 +8472,7 @@
    "pick_last_ats": -10.5,
    "opp_last_ats": -20.5,
    "conf": null,
-   "saved_at": "2026-12-15T10:05:10+00:00",
+   "saved_at": "2026-12-16T00:42:26+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.496,
@@ -8526,7 +8526,7 @@
    "start": "2026-12-21T01:20:00.000Z",
    "first_saved": "2026-12-14T15:48:13+00:00",
    "ours": 1.24,
-   "line": 3.5,
+   "line": 4.5,
    "open": null,
    "inj_home": 0.6,
    "inj_away": 0.54,
@@ -8534,14 +8534,14 @@
    "pick_last_ats": -2.5,
    "opp_last_ats": -3.5,
    "conf": null,
-   "saved_at": "2026-12-15T10:05:10+00:00",
+   "saved_at": "2026-12-16T00:42:26+00:00",
    "max_conf": false,
    "sens": {
-    "model": 0.504,
-    "eff": 0.52,
+    "model": 0.5058,
+    "eff": 0.526,
     "last_ats": 0.5006,
     "rest": 0.5051,
-    "fav": 0.4957,
+    "fav": 0.4944,
     "home": 0.4934,
     "last_margin": 0.4999,
     "cover_form": 0.4927
@@ -8596,7 +8596,7 @@
    "pick_last_ats": -12.5,
    "opp_last_ats": 3.5,
    "conf": null,
-   "saved_at": "2026-12-15T10:05:10+00:00",
+   "saved_at": "2026-12-16T00:42:26+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.4977,
@@ -8626,6 +8626,11 @@
     "pace": 0.5074,
     "composite": 0.5189
    },
+   "tmax_conf": false,
+   "top_conf": false,
+   "top5": false,
+   "ttop_conf": false,
+   "ttop5": false,
    "tside": -1,
    "tstack": {
     "form": -0.0492,
@@ -8634,12 +8639,7 @@
     "last": -0.0239,
     "pace": 0.0261
    },
-   "tconst": -0.0232,
-   "tmax_conf": false,
-   "top_conf": false,
-   "top5": false,
-   "ttop_conf": false,
-   "ttop5": false
+   "tconst": -0.0232
   }
  ]
 }
