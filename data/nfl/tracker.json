@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T12:06:39+00:00",
+ "updated": "2026-12-25T18:43:11+00:00",
  "model": "Matchup model with last-season prior, passing/rushing efficiency and players listed Out",
  "games": [
   {
@@ -9105,7 +9105,7 @@
    "pick_last_ats": 3.0,
    "opp_last_ats": -5.5,
    "conf": null,
-   "saved_at": "2026-12-25T12:06:39+00:00",
+   "saved_at": "2026-12-25T18:43:11+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.5023,
@@ -9117,9 +9117,9 @@
     "last_margin": 0.4999,
     "cover_form": 0.5068
    },
-   "total": 52.5,
+   "total": 53.5,
    "ours_total": 52,
-   "tconf": 0.5009,
+   "tconf": 0.506,
    "tfeat": {
     "last_h": 16.5,
     "last_a": 5.5,
@@ -9129,11 +9129,11 @@
    },
    "tens": {
     "form": 0.4819,
-    "gap": 0.5031,
-    "high": 0.5002,
+    "gap": 0.5092,
+    "high": 0.5003,
     "last": 0.4935,
     "pace": 0.5008,
-    "composite": 0.5107
+    "composite": 0.5158
    },
    "tmax_conf": false,
    "top_conf": false,
@@ -9143,8 +9143,8 @@
    "tside": 1,
    "tstack": {
     "form": -0.0799,
-    "gap": 0.0118,
-    "high": 0.0692,
+    "gap": 0.0223,
+    "high": 0.0788,
     "last": 0.0245,
     "pace": 0.0014
    },
@@ -9167,7 +9167,7 @@
    "pick_last_ats": 2.5,
    "opp_last_ats": -3.5,
    "conf": null,
-   "saved_at": "2026-12-25T12:06:39+00:00",
+   "saved_at": "2026-12-25T18:43:11+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.5005,
@@ -9221,7 +9221,7 @@
    "start": "2026-12-26T21:30:00.000Z",
    "first_saved": "2026-12-19T23:55:37+00:00",
    "ours": -6.38,
-   "line": -7.5,
+   "line": -8.5,
    "open": null,
    "inj_home": 0.34,
    "inj_away": 0.19,
@@ -9229,14 +9229,14 @@
    "pick_last_ats": -4.5,
    "opp_last_ats": -28.5,
    "conf": null,
-   "saved_at": "2026-12-25T12:06:39+00:00",
+   "saved_at": "2026-12-25T18:43:11+00:00",
    "max_conf": false,
    "sens": {
-    "model": 0.498,
-    "eff": 0.4645,
+    "model": 0.4963,
+    "eff": 0.4585,
     "last_ats": 0.4849,
     "rest": 0.5,
-    "fav": 0.5093,
+    "fav": 0.5105,
     "home": 0.4934,
     "last_margin": 0.5002,
     "cover_form": 0.5
@@ -9291,7 +9291,7 @@
    "pick_last_ats": -6.5,
    "opp_last_ats": -6.5,
    "conf": null,
-   "saved_at": "2026-12-25T12:06:39+00:00",
+   "saved_at": "2026-12-25T18:43:11+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.4977,
@@ -9353,7 +9353,7 @@
    "pick_last_ats": 6.5,
    "opp_last_ats": -18.5,
    "conf": null,
-   "saved_at": "2026-12-25T12:06:39+00:00",
+   "saved_at": "2026-12-25T18:43:11+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.4978,
@@ -9415,7 +9415,7 @@
    "pick_last_ats": -5.5,
    "opp_last_ats": 2.5,
    "conf": null,
-   "saved_at": "2026-12-25T12:06:39+00:00",
+   "saved_at": "2026-12-25T18:43:11+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.5063,
@@ -9477,7 +9477,7 @@
    "pick_last_ats": -7.5,
    "opp_last_ats": -0.5,
    "conf": null,
-   "saved_at": "2026-12-25T12:06:39+00:00",
+   "saved_at": "2026-12-25T18:43:11+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.4928,
@@ -9539,7 +9539,7 @@
    "pick_last_ats": -16.5,
    "opp_last_ats": 18.5,
    "conf": null,
-   "saved_at": "2026-12-25T12:06:39+00:00",
+   "saved_at": "2026-12-25T18:43:11+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.5029,
@@ -9601,7 +9601,7 @@
    "pick_last_ats": 13.5,
    "opp_last_ats": 16.5,
    "conf": null,
-   "saved_at": "2026-12-25T12:06:39+00:00",
+   "saved_at": "2026-12-25T18:43:11+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.5136,
@@ -9663,7 +9663,7 @@
    "pick_last_ats": -2.5,
    "opp_last_ats": 28.5,
    "conf": null,
-   "saved_at": "2026-12-25T12:06:39+00:00",
+   "saved_at": "2026-12-25T18:43:11+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.4944,
@@ -9725,7 +9725,7 @@
    "pick_last_ats": 5.5,
    "opp_last_ats": 4.5,
    "conf": null,
-   "saved_at": "2026-12-25T12:06:39+00:00",
+   "saved_at": "2026-12-25T18:43:11+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.4979,
@@ -9787,7 +9787,7 @@
    "pick_last_ats": -13.5,
    "opp_last_ats": 0.5,
    "conf": null,
-   "saved_at": "2026-12-25T12:06:39+00:00",
+   "saved_at": "2026-12-25T18:43:11+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.4988,
@@ -9849,7 +9849,7 @@
    "pick_last_ats": 9.5,
    "opp_last_ats": -2.5,
    "conf": null,
-   "saved_at": "2026-12-25T12:06:39+00:00",
+   "saved_at": "2026-12-25T18:43:11+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.507,
@@ -9861,9 +9861,9 @@
     "last_margin": 0.4998,
     "cover_form": 0.5342
    },
-   "total": 54.5,
+   "total": 55.5,
    "ours_total": 57,
-   "tconf": 0.5152,
+   "tconf": 0.5101,
    "tfeat": {
     "last_h": 1.5,
     "last_a": -14.5,
@@ -9873,11 +9873,11 @@
    },
    "tens": {
     "form": 0.4819,
-    "gap": 0.4847,
+    "gap": 0.4908,
     "high": 0.5003,
     "last": 0.5038,
     "pace": 0.4977,
-    "composite": 0.4867
+    "composite": 0.4918
    },
    "tmax_conf": false,
    "top_conf": false,
@@ -9887,8 +9887,8 @@
    "tside": -1,
    "tstack": {
     "form": -0.0799,
-    "gap": -0.0199,
-    "high": 0.0884,
+    "gap": -0.0093,
+    "high": 0.0979,
     "last": -0.0158,
     "pace": -0.0101
    },
@@ -9911,7 +9911,7 @@
    "pick_last_ats": 6.5,
    "opp_last_ats": 5.5,
    "conf": null,
-   "saved_at": "2026-12-25T12:06:39+00:00",
+   "saved_at": "2026-12-25T18:43:11+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.4985,
@@ -9973,7 +9973,7 @@
    "pick_last_ats": 2.5,
    "opp_last_ats": -28.5,
    "conf": null,
-   "saved_at": "2026-12-25T12:06:39+00:00",
+   "saved_at": "2026-12-25T18:43:11+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.5003,
