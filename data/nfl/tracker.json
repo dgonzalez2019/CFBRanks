@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T11:45:52+00:00",
+ "updated": "2026-12-25T12:06:39+00:00",
  "model": "Matchup model with last-season prior, passing/rushing efficiency and players listed Out",
  "games": [
   {
@@ -9043,7 +9043,7 @@
    "pick_last_ats": -3.0,
    "opp_last_ats": 7.5,
    "conf": null,
-   "saved_at": "2026-12-25T11:45:52+00:00",
+   "saved_at": "2026-12-25T12:06:39+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.4975,
@@ -9105,7 +9105,7 @@
    "pick_last_ats": 3.0,
    "opp_last_ats": -5.5,
    "conf": null,
-   "saved_at": "2026-12-25T11:45:52+00:00",
+   "saved_at": "2026-12-25T12:06:39+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.5023,
@@ -9167,7 +9167,7 @@
    "pick_last_ats": 2.5,
    "opp_last_ats": -3.5,
    "conf": null,
-   "saved_at": "2026-12-25T11:45:52+00:00",
+   "saved_at": "2026-12-25T12:06:39+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.5005,
@@ -9229,7 +9229,7 @@
    "pick_last_ats": -4.5,
    "opp_last_ats": -28.5,
    "conf": null,
-   "saved_at": "2026-12-25T11:45:52+00:00",
+   "saved_at": "2026-12-25T12:06:39+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.498,
@@ -9291,7 +9291,7 @@
    "pick_last_ats": -6.5,
    "opp_last_ats": -6.5,
    "conf": null,
-   "saved_at": "2026-12-25T11:45:52+00:00",
+   "saved_at": "2026-12-25T12:06:39+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.4977,
@@ -9353,7 +9353,7 @@
    "pick_last_ats": 6.5,
    "opp_last_ats": -18.5,
    "conf": null,
-   "saved_at": "2026-12-25T11:45:52+00:00",
+   "saved_at": "2026-12-25T12:06:39+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.4978,
@@ -9415,7 +9415,7 @@
    "pick_last_ats": -5.5,
    "opp_last_ats": 2.5,
    "conf": null,
-   "saved_at": "2026-12-25T11:45:52+00:00",
+   "saved_at": "2026-12-25T12:06:39+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.5063,
@@ -9477,7 +9477,7 @@
    "pick_last_ats": -7.5,
    "opp_last_ats": -0.5,
    "conf": null,
-   "saved_at": "2026-12-25T11:45:52+00:00",
+   "saved_at": "2026-12-25T12:06:39+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.4928,
@@ -9539,7 +9539,7 @@
    "pick_last_ats": -16.5,
    "opp_last_ats": 18.5,
    "conf": null,
-   "saved_at": "2026-12-25T11:45:52+00:00",
+   "saved_at": "2026-12-25T12:06:39+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.5029,
@@ -9601,7 +9601,7 @@
    "pick_last_ats": 13.5,
    "opp_last_ats": 16.5,
    "conf": null,
-   "saved_at": "2026-12-25T11:45:52+00:00",
+   "saved_at": "2026-12-25T12:06:39+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.5136,
@@ -9663,7 +9663,7 @@
    "pick_last_ats": -2.5,
    "opp_last_ats": 28.5,
    "conf": null,
-   "saved_at": "2026-12-25T11:45:52+00:00",
+   "saved_at": "2026-12-25T12:06:39+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.4944,
@@ -9725,7 +9725,7 @@
    "pick_last_ats": 5.5,
    "opp_last_ats": 4.5,
    "conf": null,
-   "saved_at": "2026-12-25T11:45:52+00:00",
+   "saved_at": "2026-12-25T12:06:39+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.4979,
@@ -9787,7 +9787,7 @@
    "pick_last_ats": -13.5,
    "opp_last_ats": 0.5,
    "conf": null,
-   "saved_at": "2026-12-25T11:45:52+00:00",
+   "saved_at": "2026-12-25T12:06:39+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.4988,
@@ -9849,7 +9849,7 @@
    "pick_last_ats": 9.5,
    "opp_last_ats": -2.5,
    "conf": null,
-   "saved_at": "2026-12-25T11:45:52+00:00",
+   "saved_at": "2026-12-25T12:06:39+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.507,
@@ -9911,7 +9911,7 @@
    "pick_last_ats": 6.5,
    "opp_last_ats": 5.5,
    "conf": null,
-   "saved_at": "2026-12-25T11:45:52+00:00",
+   "saved_at": "2026-12-25T12:06:39+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.4985,
@@ -9973,7 +9973,7 @@
    "pick_last_ats": 2.5,
    "opp_last_ats": -28.5,
    "conf": null,
-   "saved_at": "2026-12-25T11:45:52+00:00",
+   "saved_at": "2026-12-25T12:06:39+00:00",
    "max_conf": false,
    "sens": {
     "model": 0.5003,
@@ -10003,6 +10003,11 @@
     "pace": 0.5111,
     "composite": 0.5001
    },
+   "tmax_conf": false,
+   "top_conf": false,
+   "top5": false,
+   "ttop_conf": false,
+   "ttop5": true,
    "tside": -1,
    "tstack": {
     "form": -0.1128,
@@ -10011,12 +10016,7 @@
     "last": -0.0066,
     "pace": 0.0399
    },
-   "tconst": -0.0232,
-   "tmax_conf": false,
-   "top_conf": false,
-   "top5": false,
-   "ttop_conf": false,
-   "ttop5": true
+   "tconst": -0.0232
   }
  ]
 }
