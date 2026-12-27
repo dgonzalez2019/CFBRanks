@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:07:51+00:00",
+ "updated": "2026-12-27T22:27:16+00:00",
  "model": "Matchup model with last-season prior, passing/rushing efficiency and players listed Out",
  "games": [
   {
@@ -9491,7 +9491,26 @@
     "last": 0.0084,
     "pace": 0.0168
    },
-   "tconst": -0.0232
+   "tconst": -0.0232,
+   "home_pts": 9,
+   "away_pts": 26,
+   "results": {
+    "model_close": "L",
+    "model_open": null,
+    "fav37": "W",
+    "top_conf": null,
+    "top5": null,
+    "ou_model": "L",
+    "ou_ens": "W",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 1.63,
+    "model_open": null
+   }
   },
   {
    "key": "16|Baltimore Ravens|Cleveland Browns",
@@ -9553,7 +9572,26 @@
     "last": -0.0239,
     "pace": 0.0507
    },
-   "tconst": -0.0232
+   "tconst": -0.0232,
+   "home_pts": 23,
+   "away_pts": 20,
+   "results": {
+    "model_close": "P",
+    "model_open": null,
+    "fav37": "P",
+    "top_conf": null,
+    "top5": null,
+    "ou_model": "L",
+    "ou_ens": "L",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 3.68,
+    "model_open": null
+   }
   },
   {
    "key": "16|Miami Dolphins|Los Angeles Chargers",
@@ -9615,7 +9653,26 @@
     "last": -0.0112,
     "pace": 0.0962
    },
-   "tconst": -0.0232
+   "tconst": -0.0232,
+   "home_pts": 20,
+   "away_pts": 22,
+   "results": {
+    "model_close": "W",
+    "model_open": null,
+    "fav37": null,
+    "top_conf": null,
+    "top5": null,
+    "ou_model": "W",
+    "ou_ens": "L",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 3.65,
+    "model_open": null
+   }
   },
   {
    "key": "16|New Orleans Saints|Arizona Cardinals",
@@ -9677,7 +9734,26 @@
     "last": 0.0153,
     "pace": -0.0204
    },
-   "tconst": -0.0232
+   "tconst": -0.0232,
+   "home_pts": 41,
+   "away_pts": 16,
+   "results": {
+    "model_close": "L",
+    "model_open": null,
+    "fav37": "W",
+    "top_conf": null,
+    "top5": null,
+    "ou_model": "W",
+    "ou_ens": "L",
+    "ou_top": null,
+    "ou_top5": "L",
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 3.71,
+    "model_open": null
+   }
   },
   {
    "key": "16|New York Jets|New England Patriots",
@@ -9739,7 +9815,26 @@
     "last": 0.013,
     "pace": 0.045
    },
-   "tconst": -0.0232
+   "tconst": -0.0232,
+   "home_pts": 34,
+   "away_pts": 0,
+   "results": {
+    "model_close": "L",
+    "model_open": null,
+    "fav37": "W",
+    "top_conf": null,
+    "top5": null,
+    "ou_model": "W",
+    "ou_ens": "W",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 1.24,
+    "model_open": null
+   }
   },
   {
    "key": "16|Pittsburgh Steelers|Carolina Panthers",
@@ -9801,7 +9896,26 @@
     "last": -0.0066,
     "pace": -0.0037
    },
-   "tconst": -0.0232
+   "tconst": -0.0232,
+   "home_pts": 6,
+   "away_pts": 16,
+   "results": {
+    "model_close": "L",
+    "model_open": null,
+    "fav37": "W",
+    "top_conf": null,
+    "top5": null,
+    "ou_model": "L",
+    "ou_ens": "W",
+    "ou_top": null,
+    "ou_top5": null,
+    "max": null,
+    "tmax": null
+   },
+   "edges": {
+    "model_close": 2.03,
+    "model_open": null
+   }
   },
   {
    "key": "16|Las Vegas Raiders|Tennessee Titans",
@@ -9935,20 +10049,20 @@
    "neutral": false,
    "start": "2026-12-28T01:20:00.000Z",
    "first_saved": "2026-12-21T07:21:32+00:00",
-   "ours": -7.52,
+   "ours": -7.36,
    "line": -3.0,
    "open": null,
    "inj_home": 0.04,
    "inj_away": 0.07,
-   "ppa_margin": -5.14,
+   "ppa_margin": -5.09,
    "pick_last_ats": 9.5,
    "opp_last_ats": -2.5,
    "conf": null,
-   "saved_at": "2026-12-27T18:07:51+00:00",
+   "saved_at": "2026-12-27T22:27:16+00:00",
    "max_conf": false,
    "sens": {
-    "model": 0.508,
-    "eff": 0.5128,
+    "model": 0.5077,
+    "eff": 0.5125,
     "last_ats": 0.5076,
     "rest": 0.5,
     "fav": 0.5037,
@@ -9957,8 +10071,8 @@
     "cover_form": 0.5342
    },
    "total": 56.5,
-   "ours_total": 56,
-   "tconf": 0.5025,
+   "ours_total": 57,
+   "tconf": 0.5051,
    "tfeat": {
     "last_h": 1.5,
     "last_a": -14.5,
@@ -9968,11 +10082,11 @@
    },
    "tens": {
     "form": 0.4819,
-    "gap": 0.5031,
+    "gap": 0.4969,
     "high": 0.5004,
     "last": 0.5038,
     "pace": 0.4977,
-    "composite": 0.5051
+    "composite": 0.4969
    },
    "tmax_conf": false,
    "top_conf": false,
@@ -9982,7 +10096,7 @@
    "tside": -1,
    "tstack": {
     "form": -0.0799,
-    "gap": 0.0118,
+    "gap": 0.0012,
     "high": 0.1075,
     "last": -0.0158,
     "pace": -0.0101
@@ -9997,20 +10111,20 @@
    "neutral": false,
    "start": "2026-12-29T01:15:00.000Z",
    "first_saved": "2026-12-22T12:36:33+00:00",
-   "ours": 7.07,
+   "ours": 7.3,
    "line": 6.0,
    "open": null,
    "inj_home": 0.59,
    "inj_away": 1.16,
-   "ppa_margin": 5.61,
+   "ppa_margin": 5.69,
    "pick_last_ats": 6.5,
    "opp_last_ats": 5.5,
    "conf": null,
-   "saved_at": "2026-12-27T18:07:51+00:00",
+   "saved_at": "2026-12-27T22:27:16+00:00",
    "max_conf": false,
    "sens": {
-    "model": 0.4981,
-    "eff": 0.5023,
+    "model": 0.4977,
+    "eff": 0.5018,
     "last_ats": 0.4994,
     "rest": 0.4983,
     "fav": 0.4926,
